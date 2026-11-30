@@ -70,4 +70,16 @@ function renderProjectIdeas() {
       searchableText.includes(query)
     );
   });
+    projectList.innerHTML = visibleProjects
+    .map(
+      (project) => `
+    <article class="project-card">
+      <p class="project-category">${project.categoryLabel}</p>
+      <h2>${project.title}</h2>
+      <p>${project.description}</p>
+      <ul class="skill-list">${project.skills.map((skill) => `<li>${skill}</li>`).join("")}</ul>
+    </article>
+  `,
+    )
+    .join("");
 }
