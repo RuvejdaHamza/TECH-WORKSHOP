@@ -94,3 +94,17 @@ function renderProjectIdeas() {
     `${visibleSkillCount} aftësi të përfaqësuara`;
   document.querySelector("#project-empty").hidden = projectCount !== 0;
 }
+function initProjectFilters() {
+  const searchInput = document.querySelector("#project-search");
+  const categorySelect = document.querySelector("#project-category");
+  if (!searchInput || !categorySelect) return;
+
+  if (window.jQuery) {
+    window.jQuery(searchInput).on("input", renderProjectIdeas);
+    window.jQuery(categorySelect).on("change", renderProjectIdeas);
+    return;
+  }
+
+  searchInput.addEventListener("input", renderProjectIdeas);
+  categorySelect.addEventListener("change", renderProjectIdeas);
+}
