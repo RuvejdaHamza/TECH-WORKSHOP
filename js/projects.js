@@ -82,4 +82,15 @@ function renderProjectIdeas() {
   `,
     )
     .join("");
+      const visibleSkillCount = visibleProjects.reduce(
+    (total, project) => total + project.skills.length,
+    0,
+  );
+  const projectCount = visibleProjects.length;
+  const totalIdeas = projectIdeas.length;
+  document.querySelector("#project-count").textContent =
+    `${projectCount} nga ${totalIdeas} ide projektesh`;
+  document.querySelector("#project-skills").textContent =
+    `${visibleSkillCount} aftësi të përfaqësuara`;
+  document.querySelector("#project-empty").hidden = projectCount !== 0;
 }
