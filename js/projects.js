@@ -48,3 +48,26 @@ const projectIdeas = [
     skills: ["Hierarki", "Kontrast", "CSS"],
   },
 ];
+function renderProjectIdeas() {
+  const projectList = document.querySelector("#project-list");
+  if (!projectList) return;
+
+  const searchInput = document.querySelector("#project-search");
+  const categorySelect = document.querySelector("#project-category");
+  const query = searchInput.value.trim().toLocaleLowerCase("sq-AL");
+  const category = categorySelect.value;
+  const visibleProjects = projectIdeas.filter((project) => {
+    const searchableText = [
+      project.title,
+      project.description,
+      project.categoryLabel,
+      ...project.skills,
+    ]
+      .join(" ")
+      .toLocaleLowerCase("sq-AL");
+    return (
+      (category === "all" || project.category === category) &&
+      searchableText.includes(query)
+    );
+  });
+}
