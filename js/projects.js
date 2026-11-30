@@ -108,3 +108,7 @@ function initProjectFilters() {
   searchInput.addEventListener("input", renderProjectIdeas);
   categorySelect.addEventListener("change", renderProjectIdeas);
 }
+document.addEventListener("DOMContentLoaded", () => {
+  renderProjectIdeas();
+  initProjectFilters();
+});
