@@ -1,1 +1,81 @@
+.hero {
+position: relative;
+  overflow: hidden;
+  background: linear-gradient(112deg, var(--pine), #5a3148);
+  color: var(--white);
+}
 
+.hero-layout {
+display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 48px;
+  min-height: 590px;
+  padding-block: 68px 84px;
+}
+
+.hero-copy {
+position: relative;
+  z-index: 1;
+  max-width: 610px;
+  animation: page-arrive 650ms ease-out both;
+}
+
+.section-label {
+display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.eyebrow-light {
+color: #e8c7d5;
+}
+
+.status-dot {
+width: 8px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--mint);
+}
+
+.hero h1,
+.about h2,
+.section-heading h2,
+.benefits-heading h2,
+.contact h2 {
+margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.04;
+}
+
+.hero h1 {
+margin-top: 26px;
+  font-size: 68px;
+}
+
+.hero h1 span {
+color: var(--lime);
+  font-style: italic;
+}
+.hero-description {
+max-width: 490px;
+  margin: 24px 0 0;
+  color: #e7c8d4;
+  font-size: 16px;
+}
+
+.hero-actions {
+display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px;
+  margin-top: 32px;
+}
