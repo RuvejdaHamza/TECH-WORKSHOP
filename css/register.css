@@ -116,3 +116,13 @@
 .page-intro-alt h1 em {
   color: #843957;
 }
+
+.page-intro > .container > p:last-child {
+  max-width: 640px;
+  margin: 0;
+  color: #e7c8d4;
+}
+
+.page-intro-alt > .container > p:last-child {
+  color: #553344;
+}
