@@ -75,3 +75,18 @@
 .button-dark:hover {
   background: #51263b;
 }
+
+.page-intro {
+  padding-block: clamp(72px, 10vw, 128px);
+  background: linear-gradient(115deg, var(--pine), #63354f);
+  color: var(--white);
+}
+
+.page-intro-alt {
+  background: linear-gradient(115deg, #f5a9c7, #faeaf0);
+  color: var(--ink);
+}
+
+.page-intro .container {
+  animation: page-arrive 650ms ease-out both;
+}
