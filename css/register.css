@@ -126,3 +126,29 @@
 .page-intro-alt > .container > p:last-child {
   color: #553344;
 }
+
+.registration-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: start;
+  gap: 56px;
+  padding-block: 48px;
+}
+
+.registration-copy h2 {
+  margin: 0 0 20px;
+  font-family: var(--font-display);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.registration-copy h2 em {
+  color: #934264;
+  font-weight: 400;
+}
+
+.registration-copy > p {
+  max-width: 680px;
+  color: var(--ink-soft);
+}
