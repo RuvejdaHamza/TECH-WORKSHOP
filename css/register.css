@@ -64,3 +64,14 @@
   outline: 3px solid var(--coral);
   outline-offset: 2px;
 }
+
+.button-dark {
+  width: 100%;
+  justify-content: space-between;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.button-dark:hover {
+  background: #51263b;
+}
