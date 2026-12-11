@@ -40,3 +40,22 @@
 .section-label span:first-child {
   color: #9b7f8c;
 }
+
+.form-field {
+  display: grid;
+  gap: 5px;
+  color: #634554;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.form-field input {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 1px solid #b97995;
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
