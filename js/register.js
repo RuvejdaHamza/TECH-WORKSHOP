@@ -73,5 +73,11 @@ function initRegistrationForm() {
       invalidFields[0].focus();
       return;
     }
+
+    const firstName = name.split(/\s+/)[0];
+    message.textContent = `Faleminderit, ${firstName}. Formulari u validua në këtë pajisje; nuk u dërguan të dhëna.`;
+    message.className = "form-message form-message-success";
+    message.hidden = false;
+    form.reset();
   });
 }
