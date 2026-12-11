@@ -166,3 +166,26 @@
 .registration-copy > p {
   font-size: 14px;
 }
+
+.registration-form {
+  display: grid;
+  gap: 15px;
+  padding: 28px;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+
+.registration-form h2 {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: 27px;
+  font-weight: 400;
+}
+
+.registration-form .form-field {
+  gap: 6px;
+}
+
+.registration-form .form-field input {
+  min-height: 46px;
+}
