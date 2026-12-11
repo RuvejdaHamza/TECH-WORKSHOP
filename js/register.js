@@ -1,4 +1,25 @@
 function initRegistrationForm() {
   const form = document.querySelector("#registration-form");
   if (!form) return;
+
+  const message = document.querySelector("#registration-message");
+  let messageTimer;
+  const fields = {
+    fullName: {
+      input: form.elements.fullName,
+      error: document.querySelector("#full-name-error"),
+    },
+    email: {
+      input: form.elements.email,
+      error: document.querySelector("#email-error"),
+    },
+    phone: {
+      input: form.elements.phone,
+      error: document.querySelector("#phone-error"),
+    },
+    age: {
+      input: form.elements.age,
+      error: document.querySelector("#age-error"),
+    },
+  };
 }
