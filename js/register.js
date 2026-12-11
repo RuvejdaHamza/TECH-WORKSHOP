@@ -66,5 +66,12 @@ function initRegistrationForm() {
       );
       invalidFields.push(fields.age.input);
     }
+    if (invalidFields.length > 0) {
+      message.textContent = "Kontrollo fushat e shënuara dhe provo përsëri.";
+      message.className = "form-message form-message-error";
+      message.hidden = false;
+      invalidFields[0].focus();
+      return;
+    }
   });
 }
