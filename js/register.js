@@ -51,5 +51,9 @@ function initRegistrationForm() {
       setFieldError(fields.fullName, "Shkruaj emrin dhe mbiemrin.");
       invalidFields.push(fields.fullName.input);
     }
+    if (!fields.email.input.validity.valid || !email) {
+      setFieldError(fields.email, "Shkruaj një adresë email të vlefshme.");
+      invalidFields.push(fields.email.input);
+    }
   });
 }
