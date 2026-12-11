@@ -79,5 +79,9 @@ function initRegistrationForm() {
     message.className = "form-message form-message-success";
     message.hidden = false;
     form.reset();
+    messageTimer = window.setTimeout(() => {
+      message.hidden = true;
+      message.textContent = "";
+    }, 10000);
   });
 }
