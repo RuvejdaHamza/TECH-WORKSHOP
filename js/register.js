@@ -34,4 +34,17 @@ function initRegistrationForm() {
     message.hidden = true;
     window.clearTimeout(messageTimer);
   });
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    Object.values(fields).forEach((field) => setFieldError(field, ""));
+
+    const values = Object.fromEntries(new FormData(form).entries());
+    const name = String(values.fullName || "").trim();
+    const email = String(values.email || "").trim();
+    const phone = String(values.phone || "").trim();
+    const phoneDigits = phone.replace(/\D/g, "");
+    const age = Number(values.age);
+    const invalidFields = [];
+  });
 }
