@@ -59,5 +59,12 @@ function initRegistrationForm() {
       setFieldError(fields.phone, "Shkruaj një numër telefoni të vlefshëm.");
       invalidFields.push(fields.phone.input);
     }
+    if (!Number.isInteger(age) || age < 15 || age > 99) {
+      setFieldError(
+        fields.age,
+        "Pjesëmarrësit duhet të jenë 15 deri në 99 vjeç.",
+      );
+      invalidFields.push(fields.age.input);
+    }
   });
 }
