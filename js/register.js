@@ -55,5 +55,9 @@ function initRegistrationForm() {
       setFieldError(fields.email, "Shkruaj një adresë email të vlefshme.");
       invalidFields.push(fields.email.input);
     }
+    if (!/^[0-9+() -]{7,}$/.test(phone) || phoneDigits.length < 7) {
+      setFieldError(fields.phone, "Shkruaj një numër telefoni të vlefshëm.");
+      invalidFields.push(fields.phone.input);
+    }
   });
 }
