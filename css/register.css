@@ -31,3 +31,12 @@
   font-size: 17px;
   line-height: 1;
 }
+
+.section-label {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-label span:first-child {
+  color: #9b7f8c;
+}
