@@ -46,5 +46,10 @@ function initRegistrationForm() {
     const phoneDigits = phone.replace(/\D/g, "");
     const age = Number(values.age);
     const invalidFields = [];
+
+    if (name.length < 2) {
+      setFieldError(fields.fullName, "Shkruaj emrin dhe mbiemrin.");
+      invalidFields.push(fields.fullName.input);
+    }
   });
 }
