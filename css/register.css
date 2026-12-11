@@ -152,3 +152,17 @@
   max-width: 680px;
   color: var(--ink-soft);
 }
+
+.registration-layout {
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: start;
+  padding-block: 0;
+}
+
+.registration-copy .section-label {
+  margin-bottom: 30px;
+}
+
+.registration-copy > p {
+  font-size: 14px;
+}
