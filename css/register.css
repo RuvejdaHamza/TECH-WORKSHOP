@@ -207,3 +207,30 @@
   padding: 12px;
   font-size: 13px;
 }
+
+@media (max-width: 991.98px) {
+  .registration-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .page-intro h1 {
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 620px) {
+  .page-intro h1 {
+    font-size: 42px;
+  }
+
+  .registration-form {
+    padding: 20px;
+  }
+
+  .registration-copy h2 {
+    font-size: 36px;
+  }
+}
