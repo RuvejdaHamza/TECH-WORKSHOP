@@ -22,4 +22,9 @@ function initRegistrationForm() {
       error: document.querySelector("#age-error"),
     },
   };
+
+  function setFieldError(field, text) {
+    field.error.textContent = text;
+    field.input.setAttribute("aria-invalid", String(Boolean(text)));
+  }
 }
