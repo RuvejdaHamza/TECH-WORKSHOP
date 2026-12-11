@@ -85,3 +85,5 @@ function initRegistrationForm() {
     }, 10000);
   });
 }
+
+document.addEventListener("DOMContentLoaded", initRegistrationForm);
