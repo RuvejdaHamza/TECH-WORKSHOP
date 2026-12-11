@@ -59,3 +59,8 @@
   color: var(--ink);
   font: inherit;
 }
+
+.form-field input:focus-visible {
+  outline: 3px solid var(--coral);
+  outline-offset: 2px;
+}
