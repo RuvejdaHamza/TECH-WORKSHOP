@@ -41,3 +41,10 @@
           <h2>Workshop për moshat <em>15+.</em></h2>
           <p>Plotëso fushat e kërkuara. Nëse diçka mungon ose formati nuk është i saktë, do të shfaqet një udhëzim pranë fushës përkatëse.</p>
         </div>
+        <form class="registration-form" id="registration-form" novalidate>
+          <h2>Të dhënat e aplikuesit</h2>
+          <div class="form-field">
+            <label for="full-name">Emri dhe mbiemri</label>
+            <input id="full-name" name="fullName" type="text" autocomplete="name" minlength="2" required aria-describedby="full-name-error">
+            <span class="field-error" id="full-name-error"></span>
+          </div>
