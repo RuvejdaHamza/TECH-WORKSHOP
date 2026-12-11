@@ -27,4 +27,11 @@ function initRegistrationForm() {
     field.error.textContent = text;
     field.input.setAttribute("aria-invalid", String(Boolean(text)));
   }
+
+  form.addEventListener("input", (event) => {
+    const fieldName = event.target.name;
+    if (fields[fieldName]) setFieldError(fields[fieldName], "");
+    message.hidden = true;
+    window.clearTimeout(messageTimer);
+  });
 }
