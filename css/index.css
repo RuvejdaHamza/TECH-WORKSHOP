@@ -217,3 +217,127 @@ display: grid;
   gap: 40px;
   padding-block: 58px 72px;
 }
+  .section-heading,
+.benefits-heading {
+display: grid;
+  grid-template-columns: 7fr 5fr;
+  align-items: end;
+  gap: 32px;
+  padding-block: 48px;
+}
+
+.about h2,
+.section-heading h2,
+.benefits-heading h2 {
+max-width: 680px;
+  font-size: 52px;
+}
+
+.about h2 em,
+.section-heading h2 em,
+.benefits-heading h2 em,
+.contact h2 em {
+color: #934264;
+  font-weight: 400;
+}
+
+.about-copy p,
+.section-heading p,
+.benefits-heading > p {
+margin: 0 0 18px;
+  color: var(--ink-soft);
+  font-size: 15px;
+}
+
+.about-copy .text-link {
+margin-top: 12px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--ink);
+}
+
+.about-strip {
+display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-display);
+  font-size: 20px;
+}
+
+.about-strip span:nth-child(even) {
+color: var(--coral);
+  font-family: var(--font-body);
+  font-size: 15px;
+}
+
+.agenda {
+background: #faeaf0;
+}
+
+.section-heading p {
+max-width: 330px;
+  margin-bottom: 5px;
+}
+
+.agenda-list {
+margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid #e7cbd6;
+}
+
+.agenda-item {
+display: grid;
+  grid-template-columns: 70px minmax(0, 1fr) 30px;
+  align-items: center;
+  gap: 12px;
+  padding: 21px 0;
+  border-bottom: 1px solid #e7cbd6;
+}
+
+.agenda-number,
+.benefit-number {
+flex: 0 0 auto;
+  color: #957989;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.agenda-number {
+width: 100%;
+}
+
+.agenda-list h3,
+.benefit-list h3 {
+margin: 0;
+  font-family: var(--font-display);
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.agenda-list p,
+.benefit-list p {
+margin: 5px 0 0;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.agenda-arrow {
+flex: 0 0 auto;
+  width: 30px;
+  color: #957989;
+  font-size: 19px;
+  text-align: right;
+}
+
+.agenda-note {
+margin: 18px 0 0;
+  color: #856b78;
+  font-size: 12px;
+}
