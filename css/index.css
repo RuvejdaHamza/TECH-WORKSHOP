@@ -79,3 +79,141 @@ display: flex;
   gap: 28px;
   margin-top: 32px;
 }
+.button {
+display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 0 19px;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 160ms ease, background-color 160ms ease;
+}
+
+.button:hover {
+transform: translateY(-2px);
+}
+
+.button-lime {
+background: var(--lime);
+  color: var(--ink);
+}
+
+.button-lime:hover {
+background: #ffd2e2;
+}
+
+.text-link {
+display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.text-link span,
+.button span {
+font-size: 17px;
+  line-height: 1;
+}
+
+.text-link:hover {
+color: #863858;
+}
+
+.text-link-light {
+color: var(--white);
+}
+
+.text-link-light:hover {
+color: var(--lime);
+}
+
+.hero-note {
+display: flex;
+  gap: 15px;
+  margin: 52px 0 0;
+  color: #c5a4b2;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.hero-note span {
+color: var(--mint);
+}
+
+.hero-visual {
+position: relative;
+  margin: 0;
+  animation: page-arrive 760ms 120ms ease-out both;
+}
+
+.hero-visual img {
+width: 100%;
+  height: 405px;
+  object-fit: cover;
+  filter: saturate(0.78);
+  transition: filter 300ms ease, transform 300ms ease;
+}
+
+.hero-visual:hover img {
+filter: saturate(0.95);
+  transform: scale(1.015);
+}
+
+.hero-visual figcaption {
+display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 14px;
+  color: #e7c8d4;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-style: italic;
+}
+
+.caption-mark {
+display: grid;
+  width: 23px;
+  aspect-ratio: 1;
+  place-items: center;
+  background: var(--mint);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-style: normal;
+}
+
+.hero-index {
+position: absolute;
+  right: 0;
+  bottom: 20px;
+  color: #987685;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  writing-mode: vertical-rl;
+}
+
+.section-label {
+padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-label span:first-child {
+color: #9b7f8c;
+}
+
+.about-content {
+display: grid;
+  grid-template-columns: 7fr 5fr;
+  align-items: center;
+  gap: 40px;
+  padding-block: 58px 72px;
+}
