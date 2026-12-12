@@ -49,3 +49,21 @@
             </select>
           </label>
         </div>
+         <p class="filter-status" id="agenda-status" aria-live="polite">5 aktivitete</p>
+        <div class="table-wrap">
+          <table class="agenda-table">
+            <caption>Aktivitetet dhe kohëzgjatjet orientuese të workshop-it</caption>
+            <thead><tr><th scope="col">Hapi</th><th scope="col">Aktiviteti</th><th scope="col">Përshkrimi</th><th scope="col">Kohëzgjatja</th></tr></thead>
+            <tbody id="agenda-rows">
+              <tr data-category="intro"><td>01</td><th scope="row">Mirëseardhja</th><td>Njohim njëri-tjetrin dhe zgjedhim pyetjet tona.</td><td>15 min</td></tr>
+              <tr data-category="intro"><td>02</td><th scope="row">Hyrje në temë</th><td>Zbërthejmë idetë me shembuj të kuptueshëm.</td><td>25 min</td></tr>
+              <tr data-category="practice"><td>03</td><th scope="row">Ushtrim praktik</th><td>Provojmë mjete dhe ndërtojmë një zgjidhje të vogël.</td><td>45 min</td></tr>
+              <tr data-category="team"><td>04</td><th scope="row">Punë në grup</th><td>Bashkojmë këndvështrimet dhe përmirësojmë idenë.</td><td>35 min</td></tr>
+              <tr data-category="share"><td>05</td><th scope="row">Prezantimi</th><td>Ndajmë rezultatet dhe çfarë mësuam gjatë rrugës.</td><td>20 min</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="empty-state" id="agenda-empty" hidden>Nuk u gjet asnjë aktivitet me këto filtra.</p>
+      </div>
+    </section>
+  </main>
