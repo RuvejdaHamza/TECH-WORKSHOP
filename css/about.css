@@ -40,3 +40,14 @@ padding-bottom: 18px;
 .section-label span:first-child {
 color: #9b7f8c;
 }
+
+.button-dark {
+width: 100%;
+  justify-content: space-between;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.button-dark:hover {
+background: #51263b;
+}
