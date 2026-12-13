@@ -341,3 +341,82 @@ margin: 18px 0 0;
   color: #856b78;
   font-size: 12px;
 }
+.benefits-heading > p {
+max-width: 310px;
+  margin-bottom: 6px;
+}
+
+.benefit-list {
+display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.benefit-list li {
+display: flex;
+  gap: 12px;
+  padding: 27px 28px 27px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.benefit-list li:nth-child(odd) {
+border-right: 1px solid var(--line);
+}
+
+.benefit-list li:nth-child(even) {
+padding-left: 28px;
+}
+
+.benefit-number {
+display: grid;
+  width: 30px;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid #d6bac6;
+  border-radius: 50%;
+}
+
+.contact {
+padding-block: 76px;
+  background: var(--lime);
+}
+
+.contact-inner {
+display: grid;
+  grid-template-columns: 7fr 5fr;
+  align-items: end;
+  gap: 48px;
+}
+
+.contact .eyebrow {
+color: #624152;
+}
+
+.contact-spark {
+color: #e85b91;
+  font-size: 17px;
+}
+
+.contact h2 {
+margin-top: 19px;
+  font-size: 54px;
+}
+
+.contact h2 em {
+color: #843957;
+}
+
+.contact-copy > p:last-child {
+max-width: 430px;
+  margin: 18px 0 0;
+  color: #634554;
+  font-size: 14px;
+}
+
+.contact-action {
+max-width: 420px;
+  margin-inline-start: auto;
+}
