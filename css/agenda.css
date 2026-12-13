@@ -16,3 +16,16 @@ animation: page-arrive 650ms ease-out both;
 .page-intro .eyebrow {
 color: #e8c7d5;
 }
+
+.page-intro-alt .eyebrow {
+color: #684b59;
+}
+
+.page-intro h1 {
+max-width: 900px;
+  margin: 20px 0;
+  font-family: var(--font-display);
+  font-size: 58px;
+  font-weight: 400;
+  line-height: 1.05;
+}
