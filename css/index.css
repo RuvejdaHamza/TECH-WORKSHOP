@@ -420,3 +420,81 @@ max-width: 430px;
 max-width: 420px;
   margin-inline-start: auto;
 }
+.application-form {
+display: grid;
+  gap: 11px;
+}
+
+.application-form h3 {
+margin: 0 0 2px;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.application-form .button {
+width: 100%;
+  margin-top: 3px;
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.button-dark {
+width: 100%;
+  justify-content: space-between;
+  background: var(--ink);
+  color: var(--white);
+}
+
+.button-dark:hover {
+background: #51263b;
+}
+
+.contact-action > p {
+margin: 15px 0 0;
+  color: #634554;
+  font-size: 12px;
+}
+
+.contact-action .placeholder-note {
+margin-top: 4px;
+  color: #795a68;
+  font-size: 10px;
+}
+
+@media (max-width: 991.98px) {
+.hero-layout {
+grid-template-columns: 1fr;
+    gap: 40px;
+    min-height: 0;
+    padding-block: 58px 68px;
+}
+
+.about-content,
+.section-heading,
+.benefits-heading,
+.contact-inner {
+grid-template-columns: 1fr;
+    gap: 28px;
+}
+
+.contact-action {
+margin-inline-start: 0;
+}
+
+.hero h1 {
+font-size: 54px;
+}
+
+.hero-visual img {
+height: 340px;
+}
+
+.about h2,
+.section-heading h2,
+.benefits-heading h2 {
+font-size: 44px;
+}
+}
+
