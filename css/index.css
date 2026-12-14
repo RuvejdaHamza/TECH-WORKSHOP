@@ -531,4 +531,51 @@ height: 300px;
 .hero-index {
 display: none;
 }
+.about-content {
+padding-block: 38px 44px;
+}
 
+.about h2,
+.section-heading h2,
+.benefits-heading h2 {
+font-size: 40px;
+}
+
+.section-heading,
+.benefits-heading {
+align-items: flex-start;
+}
+
+.about-strip {
+justify-content: flex-start;
+    font-size: 17px;
+}
+
+.agenda-list li {
+padding-block: 18px;
+}
+
+.agenda-number {
+width: 38px;
+}
+
+.agenda-arrow {
+width: 20px;
+}
+
+.agenda-list h3 {
+font-size: 21px;
+}
+
+.agenda-list p {
+max-width: 390px;
+}
+
+.contact h2 {
+font-size: 46px;
+}
+
+.contact-action {
+max-width: none;
+}
+}
