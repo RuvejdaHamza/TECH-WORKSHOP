@@ -497,4 +497,38 @@ height: 340px;
 font-size: 44px;
 }
 }
+@media (max-width: 767.98px) {
+.benefit-list li,
+.benefit-list li:nth-child(even) {
+padding: 22px 0;
+}
+
+.benefit-list li:nth-child(odd) {
+border-right: 0;
+}
+}
+@media (max-width: 620px) {
+.hero-layout {
+padding-block: 58px 68px;
+}
+
+.hero h1 {
+font-size: 48px;
+}
+
+.hero-description {
+font-size: 15px;
+}
+
+.hero-note {
+margin-top: 32px;
+}
+
+.hero-visual img {
+height: 300px;
+}
+
+.hero-index {
+display: none;
+}
 
