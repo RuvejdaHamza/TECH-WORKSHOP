@@ -76,3 +76,28 @@ width: 100%;
   color: var(--ink);
   font: inherit;
 }
+
+.search-field input:focus-visible,
+.search-field select:focus-visible {
+outline: 3px solid var(--coral);
+  outline-offset: 2px;
+}
+
+.filter-status {
+margin: 26px 0 12px;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.table-wrap {
+overflow-x: auto;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.agenda-table {
+width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+  text-align: left;
+}
