@@ -1,1 +1,78 @@
-
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shiko agjendën orientuese të Tech Workshop dhe filtro aktivitetet sipas temës.">
+  <title>Agjenda | Tech Workshop</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/agenda.css">
+  <script src="js/shared.js" defer></script>
+  <script src="js/agenda.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Kalo te përmbajtja</a>
+  <header class="site-header">
+    <nav class="primary-nav" aria-label="Navigimi kryesor">
+      <div class="container nav-inner">
+        <a class="brand" href="index.html" aria-label="Tech Workshop, faqja kryesore"><span class="brand-mark" aria-hidden="true">T</span><span>tech<span class="brand-light">workshop</span></span></a>
+        <div class="nav-links" aria-label="Faqet kryesore">
+          <a class="nav-link" href="index.html">Kreu</a>
+          <a class="nav-link" href="about.html">Rreth</a>
+          <a class="nav-link" href="agenda.html" aria-current="page">Agjenda</a>
+          <a class="nav-link" href="projects.html">Projektet</a>
+          <a class="nav-link nav-contact" href="register.html">Regjistrohu <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </nav>
+    <main id="main-content">
+    <section class="page-intro page-intro-alt">
+      <div class="container">
+        <p class="eyebrow">Plani i ditës</p>
+        <h1>Një ide, <em>hap pas hapi.</em></h1>
+        <p>Rendi dhe kohëzgjatjet janë orientuese; orari përfundimtar konfirmohet para workshop-it.</p>
+      </div>
+    </section>
+    <section class="section-pad">
+      <div class="container">
+        <div class="agenda-tools">
+          <label class="search-field" for="agenda-search">Kërko në agjendë
+            <input id="agenda-search" type="search" placeholder="p.sh. ushtrim praktik" autocomplete="off">
+          </label>
+          <label class="search-field" for="agenda-category">Tema
+            <select id="agenda-category">
+              <option value="all">Të gjitha temat</option>
+              <option value="intro">Hyrje</option>
+              <option value="practice">Praktikë</option>
+              <option value="team">Bashkëpunim</option>
+              <option value="share">Prezantim</option>
+            </select>
+          </label>
+        </div>
+         <p class="filter-status" id="agenda-status" aria-live="polite">5 aktivitete</p>
+        <div class="table-wrap">
+          <table class="agenda-table">
+            <caption>Aktivitetet dhe kohëzgjatjet orientuese të workshop-it</caption>
+            <thead><tr><th scope="col">Hapi</th><th scope="col">Aktiviteti</th><th scope="col">Përshkrimi</th><th scope="col">Kohëzgjatja</th></tr></thead>
+            <tbody id="agenda-rows">
+              <tr data-category="intro"><td>01</td><th scope="row">Mirëseardhja</th><td>Njohim njëri-tjetrin dhe zgjedhim pyetjet tona.</td><td>15 min</td></tr>
+              <tr data-category="intro"><td>02</td><th scope="row">Hyrje në temë</th><td>Zbërthejmë idetë me shembuj të kuptueshëm.</td><td>25 min</td></tr>
+              <tr data-category="practice"><td>03</td><th scope="row">Ushtrim praktik</th><td>Provojmë mjete dhe ndërtojmë një zgjidhje të vogël.</td><td>45 min</td></tr>
+              <tr data-category="team"><td>04</td><th scope="row">Punë në grup</th><td>Bashkojmë këndvështrimet dhe përmirësojmë idenë.</td><td>35 min</td></tr>
+              <tr data-category="share"><td>05</td><th scope="row">Prezantimi</th><td>Ndajmë rezultatet dhe çfarë mësuam gjatë rrugës.</td><td>20 min</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="empty-state" id="agenda-empty" hidden>Nuk u gjet asnjë aktivitet me këto filtra.</p>
+      </div>
+    </section>
+  </main>
+   <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">T</span><span>tech<span class="brand-light">workshop</span></span></a></div>
+      <p class="footer-tagline">Kurioziteti është fillimi.</p>
+      <div class="footer-meta"><a href="register.html">Kontakti <span aria-hidden="true">↗</span></a><span>Sot: <time data-current-date datetime="2026-10-07">7 tetor 2026</time></span><span>© <span data-current-year>2026</span> Tech Workshop</span></div>
+    </div>
+  </footer>
+</body>
+</html>
