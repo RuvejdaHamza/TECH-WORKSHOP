@@ -187,3 +187,14 @@ margin: 10px 0 0;
   font-weight: 400;
 }
 
+@media (max-width: 991.98px) {
+.content-grid {
+grid-template-columns: 1fr;
+    gap: 32px;
+}
+}
+
+@media (max-width: 767.98px) {
+.page-intro h1 {
+font-size: 48px;
+}
