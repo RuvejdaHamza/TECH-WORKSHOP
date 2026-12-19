@@ -218,3 +218,13 @@ align-items: flex-start;
     flex-direction: column;
 }
 }
+
+@media (max-width: 620px) {
+.page-intro h1 {
+font-size: 42px;
+}
+
+.content-article h2 {
+font-size: 36px;
+}
+}
