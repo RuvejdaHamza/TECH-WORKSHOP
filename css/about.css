@@ -198,3 +198,13 @@ grid-template-columns: 1fr;
 .page-intro h1 {
 font-size: 48px;
 }
+
+.values-grid {
+grid-template-columns: 1fr;
+}
+
+.value-item,
+.value-item + .value-item {
+padding: 20px 0;
+    border-left: 0;
+}
