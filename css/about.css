@@ -173,3 +173,17 @@ padding-block: 50px;
   background: linear-gradient(110deg, #faeaf0, var(--paper));
 }
 
+.callout-inner {
+display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.callout-inner h2 {
+margin: 10px 0 0;
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 400;
+}
+
