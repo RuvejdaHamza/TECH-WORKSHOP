@@ -79,3 +79,25 @@ max-width: 900px;
 color: var(--lime);
   font-weight: 400;
 }
+
+.page-intro > .container > p:last-child {
+max-width: 640px;
+  margin: 0;
+  color: #e7c8d4;
+}
+
+.content-grid {
+display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: start;
+  gap: 56px;
+  padding-block: 48px;
+}
+
+.content-article h2 {
+margin: 0 0 20px;
+  font-family: var(--font-display);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1.1;
+}
