@@ -161,3 +161,15 @@ margin: 12px 0 6px;
   font-size: 23px;
   font-weight: 400;
 }
+
+.value-item p {
+margin: 0;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+.callout-band {
+padding-block: 50px;
+  background: linear-gradient(110deg, #faeaf0, var(--paper));
+}
+
