@@ -208,3 +208,13 @@ grid-template-columns: 1fr;
 padding: 20px 0;
     border-left: 0;
 }
+
+.value-item + .value-item {
+border-top: 1px solid var(--line);
+}
+
+.callout-inner {
+align-items: flex-start;
+    flex-direction: column;
+}
+}
