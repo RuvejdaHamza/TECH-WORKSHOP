@@ -1,1 +1,158 @@
+.page-intro {
+padding-block: clamp(72px, 10vw, 128px);
+  background: linear-gradient(115deg, var(--pine), #63354f);
+  color: var(--white);
+}
 
+.page-intro-alt {
+background: linear-gradient(115deg, #f5a9c7, #faeaf0);
+  color: var(--ink);
+}
+
+.page-intro .container {
+animation: page-arrive 650ms ease-out both;
+}
+
+.page-intro .eyebrow {
+color: #e8c7d5;
+}
+
+.page-intro-alt .eyebrow {
+color: #684b59;
+}
+
+.page-intro h1 {
+max-width: 900px;
+  margin: 20px 0;
+  font-family: var(--font-display);
+  font-size: 58px;
+  font-weight: 400;
+  line-height: 1.05;
+}
+ 
+.page-intro h1 em {
+color: var(--lime);
+  font-weight: 400;
+}
+
+.page-intro-alt h1 em {
+color: #843957;
+}
+
+.page-intro > .container > p:last-child {
+max-width: 640px;
+  margin: 0;
+  color: #e7c8d4;
+}
+
+.page-intro-alt > .container > p:last-child {
+color: #553344;
+}
+
+.agenda-tools {
+display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 0.5fr);
+  align-items: end;
+  gap: 20px;
+  max-width: 820px;
+}
+
+.search-field {
+display: grid;
+  gap: 7px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.search-field input,
+.search-field select {
+width: 100%;
+  min-height: 46px;
+  padding: 9px 12px;
+  border: 1px solid #c9a9b8;
+  border-radius: 0;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+}
+
+.search-field input:focus-visible,
+.search-field select:focus-visible {
+outline: 3px solid var(--coral);
+  outline-offset: 2px;
+}
+
+.filter-status {
+margin: 26px 0 12px;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.table-wrap {
+overflow-x: auto;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.agenda-table {
+width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.agenda-table caption {
+padding: 12px 0;
+  color: var(--ink-soft);
+  font-size: 12px;
+  text-align: left;
+}
+
+.agenda-table th,
+.agenda-table td {
+padding: 16px 14px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.agenda-table thead th {
+background: #faeaf0;
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.agenda-table tbody th {
+font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.agenda-table tbody td {
+color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.empty-state {
+margin: 24px 0;
+  padding: 18px;
+  border-left: 3px solid var(--coral);
+  background: #faeaf0;
+  color: var(--ink);
+}
+
+@media (max-width: 767.98px) {
+.page-intro h1 {
+font-size: 48px;
+}
+}
+
+@media (max-width: 620px) {
+.agenda-tools {
+grid-template-columns: 1fr;
+}
+
+.page-intro h1 {
+font-size: 42px;
+}
+}
