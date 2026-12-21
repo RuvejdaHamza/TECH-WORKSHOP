@@ -1,1 +1,80 @@
-
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shpreh interesimin për Tech Workshop duke plotësuar formularin e regjistrimit demonstrues.">
+  <title>Regjistrimi | Tech Workshop</title>
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/register.css">
+  <script src="js/shared.js" defer></script>
+  <script src="js/register.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Kalo te përmbajtja</a>
+  <header class="site-header">
+    <nav class="primary-nav" aria-label="Navigimi kryesor">
+      <div class="container nav-inner">
+        <a class="brand" href="index.html" aria-label="Tech Workshop, faqja kryesore"><span class="brand-mark" aria-hidden="true">T</span><span>tech<span class="brand-light">workshop</span></span></a>
+        <div class="nav-links" aria-label="Faqet kryesore">
+          <a class="nav-link" href="index.html">Kreu</a>
+          <a class="nav-link" href="about.html">Rreth</a>
+          <a class="nav-link" href="agenda.html">Agjenda</a>
+          <a class="nav-link" href="projects.html">Projektet</a>
+          <a class="nav-link nav-contact" href="register.html" aria-current="page">Regjistrohu <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main id="main-content">
+    <section class="page-intro page-intro-alt">
+      <div class="container">
+        <p class="eyebrow">Hapi i parë</p>
+        <h1>Regjistro interesimin <em>tënd.</em></h1>
+        <p>Formulari kontrollohet në shfletues vetëm për demonstrim. Të dhënat nuk dërgohen dhe nuk ruhen.</p>
+      </div>
+    </section>
+    <section class="section-pad">
+      <div class="container registration-layout">
+        <div class="registration-copy">
+          <div class="section-label"><span>01</span><span>Para se të fillosh</span></div>
+          <h2>Workshop për moshat <em>15+.</em></h2>
+          <p>Plotëso fushat e kërkuara. Nëse diçka mungon ose formati nuk është i saktë, do të shfaqet një udhëzim pranë fushës përkatëse.</p>
+        </div>
+        <form class="registration-form" id="registration-form" novalidate>
+          <h2>Të dhënat e aplikuesit</h2>
+          <div class="form-field">
+            <label for="full-name">Emri dhe mbiemri</label>
+            <input id="full-name" name="fullName" type="text" autocomplete="name" minlength="2" required aria-describedby="full-name-error">
+            <span class="field-error" id="full-name-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <span class="field-error" id="email-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="phone">Numri i telefonit</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9+() -]{7,}" required aria-describedby="phone-error">
+            <span class="field-error" id="phone-error"></span>
+          </div>
+          <div class="form-field">
+            <label for="age">Mosha</label>
+            <input id="age" name="age" type="number" min="15" max="99" required aria-describedby="age-error">
+            <span class="field-error" id="age-error"></span>
+          </div>
+          <p class="form-message" id="registration-message" role="status" aria-live="polite" hidden></p>
+          <button class="button button-dark" type="submit">Kontrollo aplikimin <span aria-hidden="true">↗</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">T</span><span>tech<span class="brand-light">workshop</span></span></a></div>
+      <p class="footer-tagline">Kurioziteti është fillimi.</p>
+      <div class="footer-meta"><a href="index.html">Kthehu në krye <span aria-hidden="true">↗</span></a><span>Sot: <time data-current-date datetime="2026-10-07">7 tetor 2026</time></span><span>© <span data-current-year>2026</span> Tech Workshop</span></div>
+    </div>
+  </footer>
+</body>
+</html>
