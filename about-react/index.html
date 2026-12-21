@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rreth workshop-it | Tech Workshop</title>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@babel/standalone@7.26.10/babel.min.js"></script>
+  <script type="text/babel">
+    // Nderton faqen Rreth me seksionet e workshop-it.
+    function About() {
+      return (
+        <>
+          <main>
+            <h1>Teknologjia kuptohet më mirë <em>duke e provuar.</em></h1>
+          </main>
+        </>
+      );
+    }
+
+    ReactDOM.createRoot(document.getElementById("root")).render(<About />);
+  </script>
+</body>
+</html>
