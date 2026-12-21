@@ -59,8 +59,8 @@
                 <Col as="article" lg={7}>
                   <h2>Një workshop për <em>kuriozitetin.</em></h2>
                   <p>Tech Workshop i ndihmon pjesëmarrësit të mësojnë duke punuar me sfida konkrete. Çdo hap nis me një pyetje, vazhdon me prova dhe përfundon me ndarjen e asaj që u zbulua.</p>
-                  <p hidden={!open}>Nuk kërkohet përvojë paraprake. Udhëzimet dhe ushtrimet ndërtohen që fillestarët të mund të marrin pjesë, ndërsa puna në grup krijon hapësirë për ide të ndryshme.</p>
-                  <Button variant="dark" onClick={toggleDetails}>
+                  <p id="details" hidden={!open}>Nuk kërkohet përvojë paraprake. Udhëzimet dhe ushtrimet ndërtohen që fillestarët të mund të marrin pjesë, ndërsa puna në grup krijon hapësirë për ide të ndryshme.</p>
+                  <Button variant="dark" onClick={toggleDetails} aria-expanded={open} aria-controls="details">
                     {open ? "Lexo më pak" : "Lexo më shumë"}
                   </Button>
                 </Col>
