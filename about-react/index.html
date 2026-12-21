@@ -40,6 +40,7 @@
 
     // Nderton faqen Rreth me seksionet e workshop-it.
     function About() {
+      const today = new Date();
       const [open, setOpen] = React.useState(false);
 
       // Hap ose mbyll paragrafin shtese kur klikohet butoni.
@@ -112,6 +113,7 @@
               <a href="../index.html">techworkshop</a>
               <em>Kurioziteti është fillimi.</em>
               <a href="../register.html">Kontakti ↗</a>
+              <span>Sot: {today.toLocaleDateString("sq-AL")} · © {today.getFullYear()} Tech Workshop</span>
             </Container>
           </footer>
         </>
