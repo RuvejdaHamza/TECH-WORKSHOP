@@ -1,3 +1,4 @@
+// Lidh filtrat e agjendes me tabelen e aktiviteteve.
 function initAgendaFilters() {
   const searchInput = document.querySelector("#agenda-search");
   if (!searchInput) return;
@@ -7,7 +8,8 @@ function initAgendaFilters() {
   const emptyState = document.querySelector("#agenda-empty");
   const status = document.querySelector("#agenda-status");
   
- function filterRows() {
+  // Shfaq vetem aktivitetet qe perputhen me kerkimin dhe kategorine, pastaj perditeson numrin e tyre.
+  function filterRows() {
     const query = searchInput.value.trim().toLocaleLowerCase("sq-AL");
     const category = categorySelect.value;
     const visibleRows = rows.filter((row) => {

@@ -1,16 +1,20 @@
+/* Perdor clamp per te mbajtur hapesiren vertikale mes 72px dhe 128px. */
 .page-intro {
   padding-block: clamp(72px, 10vw, 128px);
   background: linear-gradient(115deg, var(--pine), #63354f);
   color: var(--white);
 }
 
+/* Shfaq hyrjen gradualisht me animacionin nga shared.css. */
 .page-intro .container {
   animation: page-arrive 650ms ease-out both;
 }
 
+/* Ndricon etiketen mbi sfondin e erret. */
 .page-intro .eyebrow {
   color: #e8c7d5;
 }
+/* Kufizon gjeresine e titullit dhe afron rreshtat e tij. */
 .page-intro h1 {
   max-width: 900px;
   margin: 20px 0;
@@ -20,16 +24,19 @@
   line-height: 1.05;
 }
 
+/* Thekson me ngjyre fjalet brenda elementit em. */
 .page-intro h1 em {
   color: var(--lime);
   font-weight: 400;
 }
 
+/* Kufizon gjatesine e rreshtave ne paragrafin e fundit te hyrjes. */
 .page-intro > .container > p:last-child {
   max-width: 640px;
   margin: 0;
   color: #e7c8d4;
 }
+/* Rezervon te pakten 220px per kategorine dhe ia le pjesen tjeter kerkimit. */
 .project-tools {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(220px, 0.5fr);
@@ -38,6 +45,7 @@
   max-width: 820px;
 }
 
+/* Vendos etiketen mbi fushen me 7px hapesire mes tyre. */
 .search-field {
   display: grid;
   gap: 7px;
@@ -46,6 +54,7 @@
   font-weight: 700;
 }
 
+/* U jep kerkimit dhe listes se kategorive te njejten pamje. */
 .search-field input,
 .search-field select {
   width: 100%;
@@ -58,17 +67,20 @@
   font: inherit;
 }
 
+/* Tregon me kontur se cili filter ka fokusin e tastieres. */
 .search-field input:focus-visible,
 .search-field select:focus-visible {
   outline: 3px solid var(--coral);
   outline-offset: 2px;
 }
+/* Cakton hapesiren dhe ngjyren e permbledhjes. */
 .project-summary {
   margin: 26px 0 12px;
   color: var(--ink-soft);
   font-size: 13px;
 }
 
+/* Dallon mesazhin pa rezultate me sfond roze dhe vije anesore. */
 .empty-state {
   margin: 24px 0;
   padding: 18px;
@@ -77,6 +89,7 @@
   color: var(--ink);
 }
 
+/* Shperndan numeruesit ne dy skaje dhe lejon rresht te ri. */
 .project-summary {
   display: flex;
   flex-wrap: wrap;
@@ -84,9 +97,11 @@
   gap: 10px 20px;
 }
 
+/* Heq margjinat standarde te paragrafeve te permbledhjes. */
 .project-summary p {
   margin: 0;
 }
+/* Ndan projektet ne tri kolona me vija 1px mes kartave. */
 .project-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -95,29 +110,37 @@
   border: 1px solid var(--line);
 }
 
+/* Pershtat faqen per ekrane deri ne 767.98px. */
 @media (max-width: 767.98px) {
+  /* Zvogelon titullin e hyrjes ne 48px. */
   .page-intro h1 {
     font-size: 48px;
   }
 
+  /* Kalon nga tri ne dy karta per rresht. */
   .project-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
+/* Pershtat faqen per ekrane deri ne 620px. */
 @media (max-width: 620px) {
+  /* Vendos kerkimin dhe kategorine njeri nen tjetrin. */
   .project-tools {
     grid-template-columns: 1fr;
   }
 
+  /* Ul madhesine e titullit te hyrjes ne 42px. */
   .page-intro h1 {
     font-size: 42px;
   }
 
+  /* Shfaq nje projekt per rresht. */
   .project-grid {
     grid-template-columns: 1fr;
   }
 }
+/* Lejon ngushtimin e kartes dhe animon hyrjen e saj. */
 .project-card {
   min-width: 0;
   padding: 24px;
@@ -125,12 +148,14 @@
   animation: page-arrive 420ms ease-out both;
 }
 
+/* Vonesat rriten me 40ms qe kartat te shfaqen me radhe. */
 .project-card:nth-child(2) { animation-delay: 40ms; }
 .project-card:nth-child(3) { animation-delay: 80ms; }
 .project-card:nth-child(4) { animation-delay: 120ms; }
 .project-card:nth-child(5) { animation-delay: 160ms; }
 .project-card:nth-child(6) { animation-delay: 200ms; }
 
+/* Shfaq kategorine me shkronja te medha mbi titull. */
 .project-category {
   margin: 0 0 12px;
   color: #934264;
@@ -138,6 +163,7 @@
   font-weight: 800;
   text-transform: uppercase;
 }
+/* Le hapesire mes titullit dhe pershkrimit. */
 .project-card h2 {
   margin: 0 0 10px;
   font-family: var(--font-display);
@@ -146,11 +172,13 @@
   line-height: 1.15;
 }
 
+/* Stilizon paragrafet e kartes duke perjashtuar kategorine. */
 .project-card > p:not(.project-category) {
   color: var(--ink-soft);
   font-size: 14px;
 }
 
+/* Lejon aftesite te kalojne ne rresht te ri pa shenjat e listes. */
 .skill-list {
   display: flex;
   flex-wrap: wrap;
@@ -160,6 +188,7 @@
   list-style: none;
 }
 
+/* Vendos secilen aftesi brenda nje kornize te holle. */
 .skill-list li {
   padding: 4px 8px;
   border: 1px solid var(--line);

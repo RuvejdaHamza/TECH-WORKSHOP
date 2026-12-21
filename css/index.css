@@ -1,3 +1,4 @@
+/* Kufizon pjeset qe dalin jashte hyrjes dhe vendos sfondin me gradient. */
 .hero {
 position: relative;
   overflow: hidden;
@@ -5,6 +6,7 @@ position: relative;
   color: var(--white);
 }
 
+/* Ndan hyrjen ne dy kolona duke i lene pak me shume vend tekstit. */
 .hero-layout {
 display: grid;
   grid-template-columns: 1.05fr 0.95fr;
@@ -14,6 +16,7 @@ display: grid;
   padding-block: 68px 84px;
 }
 
+/* Kufizon gjeresine e tekstit dhe animon shfaqjen e tij. */
 .hero-copy {
 position: relative;
   z-index: 1;
@@ -21,6 +24,7 @@ position: relative;
   animation: page-arrive 650ms ease-out both;
 }
 
+/* Rreshton etiketen me simbolin dhe i kthen shkronjat ne te medha. */
 .section-label {
 display: flex;
   align-items: center;
@@ -33,10 +37,12 @@ display: flex;
   text-transform: uppercase;
 }
 
+/* Ndricon etiketen mbi sfondin e erret. */
 .eyebrow-light {
 color: #e8c7d5;
 }
 
+/* Kthen katrorin 8px ne pike me ane te border-radius. */
 .status-dot {
 width: 8px;
   aspect-ratio: 1;
@@ -44,6 +50,7 @@ width: 8px;
   background: var(--mint);
 }
 
+/* Perdor te njejtin font dhe lartesi relative te rreshtit per titujt. */
 .hero h1,
 .about h2,
 .section-heading h2,
@@ -56,15 +63,18 @@ margin: 0;
   line-height: 1.04;
 }
 
+/* Ndan titullin kryesor nga etiketa siper tij. */
 .hero h1 {
 margin-top: 26px;
   font-size: 68px;
 }
 
+/* Thekson nje pjese te titullit me ngjyre dhe shkrim te pjerret. */
 .hero h1 span {
 color: var(--lime);
   font-style: italic;
 }
+/* Kufizon gjatesine e rreshtave te pershkrimit. */
 .hero-description {
 max-width: 490px;
   margin: 24px 0 0;
@@ -72,6 +82,7 @@ max-width: 490px;
   font-size: 16px;
 }
 
+/* Lejon butonat te kalojne ne rresht te ri kur mungon vendi. */
 .hero-actions {
 display: flex;
   flex-wrap: wrap;
@@ -79,6 +90,7 @@ display: flex;
   gap: 28px;
   margin-top: 32px;
 }
+/* Qendron tekstin dhe ikonen brenda butonit. */
 .button {
 display: inline-flex;
   min-height: 50px;
@@ -92,19 +104,23 @@ display: inline-flex;
   transition: transform 160ms ease, background-color 160ms ease;
 }
 
+/* Ngre butonin me 2px kur kursori kalon mbi te. */
 .button:hover {
 transform: translateY(-2px);
 }
 
+/* Vendos tekst te erret mbi sfond roze. */
 .button-lime {
 background: var(--lime);
   color: var(--ink);
 }
 
+/* Ndricon sfondin kur kursori kalon mbi buton. */
 .button-lime:hover {
 background: #ffd2e2;
 }
 
+/* Rreshton tekstin e lidhjes me simbolin perkates. */
 .text-link {
 display: inline-flex;
   align-items: center;
@@ -115,24 +131,29 @@ display: inline-flex;
   text-decoration: none;
 }
 
+/* Rrit madhesine e simboleve ne lidhje dhe butona. */
 .text-link span,
 .button span {
 font-size: 17px;
   line-height: 1;
 }
 
+/* Dallon lidhjen kur kursori kalon mbi te. */
 .text-link:hover {
 color: #863858;
 }
 
+/* Perdor lidhje te bardhe mbi sfond te erret. */
 .text-link-light {
 color: var(--white);
 }
 
+/* Ngjyros lidhjen e bardhe kur kursori kalon mbi te. */
 .text-link-light:hover {
 color: var(--lime);
 }
 
+/* Ndan shenimin nga butonat dhe zgjeron hapesiren mes shkronjave. */
 .hero-note {
 display: flex;
   gap: 15px;
@@ -144,16 +165,19 @@ display: flex;
   text-transform: uppercase;
 }
 
+/* Dallon pjeset brenda span me ngjyre mente. */
 .hero-note span {
 color: var(--mint);
 }
 
+/* Vonon hyrjen e figures me 120ms pas nisjes se tekstit. */
 .hero-visual {
 position: relative;
   margin: 0;
   animation: page-arrive 760ms 120ms ease-out both;
 }
 
+/* Mbush kornizen pa shtremberuar foton dhe zbut ngjyrat. */
 .hero-visual img {
 width: 100%;
   height: 405px;
@@ -162,11 +186,13 @@ width: 100%;
   transition: filter 300ms ease, transform 300ms ease;
 }
 
+/* Zmadhon pak foton dhe forcon ngjyrat kur kursori kalon mbi te. */
 .hero-visual:hover img {
 filter: saturate(0.95);
   transform: scale(1.015);
 }
 
+/* Rreshton simbolin me pershkrimin poshte fotos. */
 .hero-visual figcaption {
 display: flex;
   align-items: center;
@@ -178,6 +204,7 @@ display: flex;
   font-style: italic;
 }
 
+/* Qendron simbolin ne nje katror 23px. */
 .caption-mark {
 display: grid;
   width: 23px;
@@ -190,6 +217,7 @@ display: grid;
   font-style: normal;
 }
 
+/* Vendos shkrimin vertikalisht ne skajin e djathte. */
 .hero-index {
 position: absolute;
   right: 0;
@@ -201,15 +229,18 @@ position: absolute;
   writing-mode: vertical-rl;
 }
 
+/* Ndan etiketen nga permbajtja me nje vije te holle. */
 .section-label {
 padding-bottom: 18px;
   border-bottom: 1px solid var(--line);
 }
 
+/* Dallon pjesen e pare te etiketes me ngjyre me te zbehte. */
 .section-label span:first-child {
 color: #9b7f8c;
 }
 
+/* Ndan prezantimin ne dy kolona ne raportin 7 me 5. */
 .about-content {
 display: grid;
   grid-template-columns: 7fr 5fr;
@@ -217,6 +248,7 @@ display: grid;
   gap: 40px;
   padding-block: 58px 72px;
 }
+  /* Rreshton titullin dhe pershkrimin sipas skajit te poshtem. */
   .section-heading,
 .benefits-heading {
 display: grid;
@@ -226,6 +258,7 @@ display: grid;
   padding-block: 48px;
 }
 
+/* Kufizon gjeresine e titujve te seksioneve. */
 .about h2,
 .section-heading h2,
 .benefits-heading h2 {
@@ -233,6 +266,7 @@ max-width: 680px;
   font-size: 52px;
 }
 
+/* Dallon fjalet brenda em me ngjyre me te erret. */
 .about h2 em,
 .section-heading h2 em,
 .benefits-heading h2 em,
@@ -241,6 +275,7 @@ color: #934264;
   font-weight: 400;
 }
 
+/* Unifikon pamjen e paragrafeve shpjeguese. */
 .about-copy p,
 .section-heading p,
 .benefits-heading > p {
@@ -249,12 +284,14 @@ margin: 0 0 18px;
   font-size: 15px;
 }
 
+/* Shton vije poshte lidhjes per me shume informacion. */
 .about-copy .text-link {
 margin-top: 12px;
   padding-bottom: 5px;
   border-bottom: 1px solid var(--ink);
 }
 
+/* Shperndan elementet mes dy vijave dhe lejon kalimin ne rresht te ri. */
 .about-strip {
 display: flex;
   flex-wrap: wrap;
@@ -268,21 +305,25 @@ display: flex;
   font-size: 20px;
 }
 
+/* Dallon elementet ne pozicione cift me ngjyre dhe font tjeter. */
 .about-strip span:nth-child(even) {
 color: var(--coral);
   font-family: var(--font-body);
   font-size: 15px;
 }
 
+/* Ndan agjenden nga seksionet e tjera me sfond roze. */
 .agenda {
 background: #faeaf0;
 }
 
+/* Kufizon gjeresine e pershkrimit prane titullit. */
 .section-heading p {
 max-width: 330px;
   margin-bottom: 5px;
 }
 
+/* Heq shenjat e listes dhe vendos vijen e pare. */
 .agenda-list {
 margin: 0;
   padding: 0;
@@ -290,6 +331,7 @@ margin: 0;
   border-top: 1px solid #e7cbd6;
 }
 
+/* Rezervon kolona per numrin dhe shigjeten duke ia lene mesin tekstit. */
 .agenda-item {
 display: grid;
   grid-template-columns: 70px minmax(0, 1fr) 30px;
@@ -299,6 +341,7 @@ display: grid;
   border-bottom: 1px solid #e7cbd6;
 }
 
+/* Mban numrat me permasa te qendrueshme brenda rreshtave flex. */
 .agenda-number,
 .benefit-number {
 flex: 0 0 auto;
@@ -308,10 +351,12 @@ flex: 0 0 auto;
   letter-spacing: 0.08em;
 }
 
+/* Shtrin numrin ne gjeresine e kolones se vet. */
 .agenda-number {
 width: 100%;
 }
 
+/* Unifikon titujt e aktiviteteve dhe perfitimeve. */
 .agenda-list h3,
 .benefit-list h3 {
 margin: 0;
@@ -321,6 +366,7 @@ margin: 0;
   line-height: 1.2;
 }
 
+/* Le pak hapesire mes titullit dhe detajeve. */
 .agenda-list p,
 .benefit-list p {
 margin: 5px 0 0;
@@ -328,6 +374,7 @@ margin: 5px 0 0;
   font-size: 13px;
 }
 
+/* Rreshton shigjeten djathtas. */
 .agenda-arrow {
 flex: 0 0 auto;
   width: 30px;
@@ -336,16 +383,19 @@ flex: 0 0 auto;
   text-align: right;
 }
 
+/* Ndan shenimin nga lista e aktiviteteve. */
 .agenda-note {
 margin: 18px 0 0;
   color: #856b78;
   font-size: 12px;
 }
+/* Kufizon gjeresine e hyrjes se perfitimeve. */
 .benefits-heading > p {
 max-width: 310px;
   margin-bottom: 6px;
 }
 
+/* Shfaq dy perfitime per rresht. */
 .benefit-list {
 display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -355,6 +405,7 @@ display: grid;
   border-top: 1px solid var(--line);
 }
 
+/* Vendos numrin prane tekstit dhe ndan rreshtat me vije. */
 .benefit-list li {
 display: flex;
   gap: 12px;
@@ -362,14 +413,17 @@ display: flex;
   border-bottom: 1px solid var(--line);
 }
 
+/* Shton vije ne te djathte te elementeve teke. */
 .benefit-list li:nth-child(odd) {
 border-right: 1px solid var(--line);
 }
 
+/* Largon tekstin e elementeve cift nga vija ndarese. */
 .benefit-list li:nth-child(even) {
 padding-left: 28px;
 }
 
+/* Qendron numrin e perfitimit brenda nje rrethi. */
 .benefit-number {
 display: grid;
   width: 30px;
@@ -379,11 +433,13 @@ display: grid;
   border-radius: 50%;
 }
 
+/* Dallon seksionin e kontaktit me sfond roze. */
 .contact {
 padding-block: 76px;
   background: var(--lime);
 }
 
+/* Ndan kontaktin ne dy kolona te rreshtuara poshte. */
 .contact-inner {
 display: grid;
   grid-template-columns: 7fr 5fr;
@@ -391,24 +447,29 @@ display: grid;
   gap: 48px;
 }
 
+/* Pershtat ngjyren e etiketes me sfondin roze. */
 .contact .eyebrow {
 color: #624152;
 }
 
+/* Thekson simbolin dekorativ te kontaktit. */
 .contact-spark {
 color: #e85b91;
   font-size: 17px;
 }
 
+/* Ndan titullin e kontaktit nga etiketa. */
 .contact h2 {
 margin-top: 19px;
   font-size: 54px;
 }
 
+/* Pershtat ngjyren e fjaleve te theksuara ne titull. */
 .contact h2 em {
 color: #843957;
 }
 
+/* Kufizon gjeresine e paragrafit te fundit te kontaktit. */
 .contact-copy > p:last-child {
 max-width: 430px;
   margin: 18px 0 0;
@@ -416,15 +477,18 @@ max-width: 430px;
   font-size: 14px;
 }
 
+/* Shtyn bllokun e veprimeve djathtas brenda kolones. */
 .contact-action {
 max-width: 420px;
   margin-inline-start: auto;
 }
+/* Le 11px mes elementeve te formularit. */
 .application-form {
 display: grid;
   gap: 11px;
 }
 
+/* Dallon titullin e formularit me fontin e titujve. */
 .application-form h3 {
 margin: 0 0 2px;
   font-family: var(--font-display);
@@ -432,6 +496,7 @@ margin: 0 0 2px;
   font-weight: 400;
 }
 
+/* Shtrin butonin dhe tregon me kursor se mund te klikohet. */
 .application-form .button {
 width: 100%;
   margin-top: 3px;
@@ -440,6 +505,7 @@ width: 100%;
   font-family: inherit;
 }
 
+/* Shtrin butonin ne gjithe gjeresine dhe ndan tekstin nga ikona. */
 .button-dark {
 width: 100%;
   justify-content: space-between;
@@ -447,23 +513,28 @@ width: 100%;
   color: var(--white);
 }
 
+/* Ndryshon sfondin e butonit te erret kur kursori kalon mbi te. */
 .button-dark:hover {
 background: #51263b;
 }
 
+/* Ndan tekstin shpjegues nga veprimet. */
 .contact-action > p {
 margin: 15px 0 0;
   color: #634554;
   font-size: 12px;
 }
 
+/* Shfaq shenimin shtese me tekst me te vogel. */
 .contact-action .placeholder-note {
 margin-top: 4px;
   color: #795a68;
   font-size: 10px;
 }
 
+/* Zbaton rregullat e meposhtme deri ne gjeresine 991.98px. */
 @media (max-width: 991.98px) {
+/* Vendos foton poshte tekstit dhe heq lartesine minimale. */
 .hero-layout {
 grid-template-columns: 1fr;
     gap: 40px;
@@ -471,6 +542,7 @@ grid-template-columns: 1fr;
     padding-block: 58px 68px;
 }
 
+/* Kalon seksionet me dy kolona ne nje kolone. */
 .about-content,
 .section-heading,
 .benefits-heading,
@@ -479,102 +551,127 @@ grid-template-columns: 1fr;
     gap: 28px;
 }
 
+/* Heq shtyrjen automatike te bllokut djathtas. */
 .contact-action {
 margin-inline-start: 0;
 }
 
+/* Ul madhesine e titullit kryesor ne 54px. */
 .hero h1 {
 font-size: 54px;
 }
 
+/* Ul lartesine e fotos ne 340px. */
 .hero-visual img {
 height: 340px;
 }
 
+/* Zvogelon titujt e seksioneve ne 44px. */
 .about h2,
 .section-heading h2,
 .benefits-heading h2 {
 font-size: 44px;
 }
 }
+/* Pershtat faqen per ekrane deri ne 767.98px. */
 @media (max-width: 767.98px) {
+/* Heq hapesirat anesore per te dyja kolonat e perfitimeve. */
 .benefit-list li,
 .benefit-list li:nth-child(even) {
 padding: 22px 0;
 }
 
+/* Heq vijen vertikale mes perfitimeve. */
 .benefit-list li:nth-child(odd) {
 border-right: 0;
 }
 }
+/* Pershtat faqen per ekrane deri ne 620px. */
 @media (max-width: 620px) {
+/* Percakton hapesiren siper dhe poshte hyrjes. */
 .hero-layout {
 padding-block: 58px 68px;
 }
 
+/* Ul madhesine e titullit kryesor ne 48px. */
 .hero h1 {
 font-size: 48px;
 }
 
+/* Zvogelon tekstin e pershkrimit. */
 .hero-description {
 font-size: 15px;
 }
 
+/* Afron shenimin me butonat. */
 .hero-note {
 margin-top: 32px;
 }
 
+/* Ul lartesine e fotos ne 300px. */
 .hero-visual img {
 height: 300px;
 }
 
+/* Fsheh shkrimin vertikal per te kursyer vend. */
 .hero-index {
 display: none;
 }
+/* Zvogelon hapesiren vertikale te prezantimit. */
 .about-content {
 padding-block: 38px 44px;
 }
 
+/* Ul titujt e seksioneve ne 40px. */
 .about h2,
 .section-heading h2,
 .benefits-heading h2 {
 font-size: 40px;
 }
 
+/* Rreshton elementet ne fillim te zones se tyre. */
 .section-heading,
 .benefits-heading {
 align-items: flex-start;
 }
 
+/* Grupon elementet ne fillim te rreshtit. */
 .about-strip {
 justify-content: flex-start;
     font-size: 17px;
 }
 
+/* Zvogelon hapesiren vertikale te aktiviteteve. */
 .agenda-list li {
 padding-block: 18px;
 }
 
+/* Kufizon gjeresine e numrit ne 38px. */
 .agenda-number {
 width: 38px;
 }
 
+/* Ngushton shigjeten ne 20px. */
 .agenda-arrow {
 width: 20px;
 }
 
+/* Ul madhesine e titujve te aktiviteteve. */
 .agenda-list h3 {
 font-size: 21px;
 }
 
+/* Kufizon gjeresine e detajeve te aktivitetit. */
 .agenda-list p {
 max-width: 390px;
 }
 
+/* Zvogelon titullin e kontaktit ne 46px. */
 .contact h2 {
 font-size: 46px;
 }
 
+/* Heq kufirin e gjeresise per bllokun e veprimeve. */
 .contact-action {
 max-width: none;
 }

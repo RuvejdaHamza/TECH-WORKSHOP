@@ -1,3 +1,4 @@
+/* Rreshton etiketen me simbolin dhe i kthen shkronjat ne te medha. */
 .section-label {
   display: flex;
   align-items: center;
@@ -10,6 +11,7 @@
   text-transform: uppercase;
 }
 
+/* Qendron tekstin dhe ikonen brenda butonit. */
 .button {
   display: inline-flex;
   min-height: 50px;
@@ -23,24 +25,29 @@
   transition: transform 160ms ease, background-color 160ms ease;
 }
 
+/* Ngre butonin me 2px kur kursori kalon mbi te. */
 .button:hover {
   transform: translateY(-2px);
 }
 
+/* Rrit madhesine e simbolit brenda butonit. */
 .button span {
   font-size: 17px;
   line-height: 1;
 }
 
+/* Ndan etiketen nga permbajtja me nje vije te holle. */
 .section-label {
   padding-bottom: 18px;
   border-bottom: 1px solid var(--line);
 }
 
+/* Dallon pjesen e pare te etiketes me ngjyre me te zbehte. */
 .section-label span:first-child {
   color: #9b7f8c;
 }
 
+/* Vendos etiketen, fushen dhe gabimin ne rreshta te ndare. */
 .form-field {
   display: grid;
   gap: 5px;
@@ -49,6 +56,7 @@
   font-weight: 700;
 }
 
+/* Shtrin fushen dhe trashegon fontin nga prindi. */
 .form-field input {
   width: 100%;
   min-height: 42px;
@@ -60,11 +68,13 @@
   font: inherit;
 }
 
+/* Tregon me kontur fushen aktive gjate perdorimit te tastieres. */
 .form-field input:focus-visible {
   outline: 3px solid var(--coral);
   outline-offset: 2px;
 }
 
+/* Shtrin butonin ne gjithe gjeresine dhe ndan tekstin nga ikona. */
 .button-dark {
   width: 100%;
   justify-content: space-between;
@@ -72,33 +82,40 @@
   color: var(--white);
 }
 
+/* Ndryshon sfondin e butonit te erret kur kursori kalon mbi te. */
 .button-dark:hover {
   background: #51263b;
 }
 
+/* Perdor clamp per te mbajtur hapesiren vertikale mes 72px dhe 128px. */
 .page-intro {
   padding-block: clamp(72px, 10vw, 128px);
   background: linear-gradient(115deg, var(--pine), #63354f);
   color: var(--white);
 }
 
+/* Kalon ne sfond roze me tekst te erret. */
 .page-intro-alt {
   background: linear-gradient(115deg, #f5a9c7, #faeaf0);
   color: var(--ink);
 }
 
+/* Shfaq hyrjen gradualisht me animacionin nga shared.css. */
 .page-intro .container {
   animation: page-arrive 650ms ease-out both;
 }
 
+/* Ndricon etiketen mbi sfondin e erret. */
 .page-intro .eyebrow {
   color: #e8c7d5;
 }
 
+/* Erreson etiketen mbi sfondin roze. */
 .page-intro-alt .eyebrow {
   color: #684b59;
 }
 
+/* Kufizon gjeresine e titullit dhe afron rreshtat e tij. */
 .page-intro h1 {
   max-width: 900px;
   margin: 20px 0;
@@ -108,25 +125,30 @@
   line-height: 1.05;
 }
 
+/* Thekson me ngjyre fjalet brenda elementit em. */
 .page-intro h1 em {
   color: var(--lime);
   font-weight: 400;
 }
 
+/* Pershtat ngjyren e theksimit me sfondin e hapur. */
 .page-intro-alt h1 em {
   color: #843957;
 }
 
+/* Kufizon gjatesine e rreshtave ne paragrafin e fundit te hyrjes. */
 .page-intro > .container > p:last-child {
   max-width: 640px;
   margin: 0;
   color: #e7c8d4;
 }
 
+/* Rrit kontrastin e paragrafit mbi sfondin roze. */
 .page-intro-alt > .container > p:last-child {
   color: #553344;
 }
 
+/* Ndan tekstin dhe panelin ne dy kolona me me shume vend per tekstin. */
 .registration-layout {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
@@ -135,6 +157,7 @@
   padding-block: 48px;
 }
 
+/* Le hapesire poshte titullit te seksionit. */
 .registration-copy h2 {
   margin: 0 0 20px;
   font-family: var(--font-display);
@@ -143,30 +166,36 @@
   line-height: 1.1;
 }
 
+/* Dallon fjalet e theksuara ne titull. */
 .registration-copy h2 em {
   color: #934264;
   font-weight: 400;
 }
 
+/* Kufizon gjeresine e paragrafit per lexim me te lehte. */
 .registration-copy > p {
   max-width: 680px;
   color: var(--ink-soft);
 }
 
+/* Ky rregull ka perparesi ndaj ndarjes me siper dhe i jep formularit kolonen me te gjere. */
 .registration-layout {
   grid-template-columns: 0.8fr 1.2fr;
   align-items: start;
   padding-block: 0;
 }
 
+/* Ndan etiketen nga titulli i regjistrimit. */
 .registration-copy .section-label {
   margin-bottom: 30px;
 }
 
+/* Cakton madhesine e tekstit shpjegues. */
 .registration-copy > p {
   font-size: 14px;
 }
 
+/* Grupon fushat ne nje panel te bardhe me hapesira te barabarta. */
 .registration-form {
   display: grid;
   gap: 15px;
@@ -175,6 +204,7 @@
   background: var(--white);
 }
 
+/* Dallon titullin e formularit nga etiketat. */
 .registration-form h2 {
   margin: 0 0 4px;
   font-family: var(--font-display);
@@ -182,18 +212,22 @@
   font-weight: 400;
 }
 
+/* Le 6px mes elementeve te seciles fushe. */
 .registration-form .form-field {
   gap: 6px;
 }
 
+/* Rrit lartesine minimale nga 42px ne 46px. */
 .registration-form .form-field input {
   min-height: 46px;
 }
 
+/* Ngjyros kufirin kur JavaScript e shenon fushen si te pavlefshme. */
 .registration-form [aria-invalid="true"] {
   border-color: #a32642;
 }
 
+/* Rezervon vend per gabimin qe fushat poshte te mos levizin kur ai shfaqet. */
 .field-error {
   display: block;
   min-height: 1.1em;
@@ -202,34 +236,43 @@
   font-weight: 600;
 }
 
+/* Le hapesire rreth mesazhit pas kontrollit te formularit. */
 .form-message {
   margin: 0;
   padding: 12px;
   font-size: 13px;
 }
 
+/* Zbaton rregullat e meposhtme deri ne gjeresine 991.98px. */
 @media (max-width: 991.98px) {
+  /* Vendos formularin poshte udhezimeve. */
   .registration-layout {
     grid-template-columns: 1fr;
     gap: 32px;
   }
 }
 
+/* Pershtat faqen per ekrane deri ne 767.98px. */
 @media (max-width: 767.98px) {
+  /* Zvogelon titullin e hyrjes ne 48px. */
   .page-intro h1 {
     font-size: 48px;
   }
 }
 
+/* Pershtat faqen per ekrane deri ne 620px. */
 @media (max-width: 620px) {
+  /* Ul madhesine e titullit te hyrjes ne 42px. */
   .page-intro h1 {
     font-size: 42px;
   }
 
+  /* Zvogelon hapesiren e brendshme per t'u lene me shume vend fushave. */
   .registration-form {
     padding: 20px;
   }
 
+  /* Ul madhesine e titullit mbi udhezimet. */
   .registration-copy h2 {
     font-size: 36px;
   }

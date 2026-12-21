@@ -48,6 +48,7 @@ const projectIdeas = [
     skills: ["Hierarki", "Kontrast", "CSS"],
   },
 ];
+// Shfaq projektet e filtruara dhe perditeson numrin e projekteve dhe te aftesive.
 function renderProjectIdeas() {
   const projectList = document.querySelector("#project-list");
   if (!projectList) return;
@@ -56,6 +57,7 @@ function renderProjectIdeas() {
   const categorySelect = document.querySelector("#project-category");
   const query = searchInput.value.trim().toLocaleLowerCase("sq-AL");
   const category = categorySelect.value;
+  // Kerkon tekstin ne titull, pershkrim, kategori dhe aftesi.
   const visibleProjects = projectIdeas.filter((project) => {
     const searchableText = [
       project.title,
@@ -94,6 +96,7 @@ function renderProjectIdeas() {
     `${visibleSkillCount} aftësi të përfaqësuara`;
   document.querySelector("#project-empty").hidden = projectCount !== 0;
 }
+// Lidh filtrat me listen e projekteve duke perdorur jQuery kur eshte ne dispozicion.
 function initProjectFilters() {
   const searchInput = document.querySelector("#project-search");
   const categorySelect = document.querySelector("#project-category");
