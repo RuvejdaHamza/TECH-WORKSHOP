@@ -1,3 +1,4 @@
+// Pergatit fushat dhe mesazhet per kontrollin e formularit te regjistrimit.
 function initRegistrationForm() {
   const form = document.querySelector("#registration-form");
   if (!form) return;
@@ -23,11 +24,13 @@ function initRegistrationForm() {
     },
   };
 
+  // Shfaq ose heq gabimin dhe perditeson gjendjen e fushes per lexuesit e ekranit.
   function setFieldError(field, text) {
     field.error.textContent = text;
     field.input.setAttribute("aria-invalid", String(Boolean(text)));
   }
 
+  // Kur perdoruesi ndryshon nje fushe, pastron gabimin e saj dhe fsheh mesazhin e formularit.
   form.addEventListener("input", (event) => {
     const fieldName = event.target.name;
     if (fields[fieldName]) setFieldError(fields[fieldName], "");
@@ -35,6 +38,7 @@ function initRegistrationForm() {
     window.clearTimeout(messageTimer);
   });
 
+  // Kontrollon te dhenat ne shfletues pa i derguar ne server.
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     Object.values(fields).forEach((field) => setFieldError(field, ""));
@@ -79,6 +83,7 @@ function initRegistrationForm() {
     message.className = "form-message form-message-success";
     message.hidden = false;
     form.reset();
+    // Fsheh mesazhin e suksesit pas 10 sekondash.
     messageTimer = window.setTimeout(() => {
       message.hidden = true;
       message.textContent = "";

@@ -1,4 +1,5 @@
 /* Shared styles for the site */
+/* Percakton ngjyrat, fontet dhe hapesirat qe faqet perdorin me var(). */
 :root {
 color-scheme: light;
   --ink: #321b28;
@@ -15,14 +16,17 @@ color-scheme: light;
   --space-section: 112px;
 }
 
+/* Perfshin kufirin dhe hapesiren e brendshme ne permasat e elementit. */
 * {
 box-sizing: border-box;
 }
 
+/* Zbut levizjen drejt seksioneve te faqes. */
 html {
 scroll-behavior: smooth;
 }
 
+/* Heq margjinen e shfletuesit dhe cakton pamjen baze te tekstit. */
 body {
 margin: 0;
   background: var(--paper);
@@ -32,20 +36,24 @@ margin: 0;
   line-height: 1.65;
 }
 
+/* Mban imazhin brenda gjeresise se prindit. */
 img {
 display: block;
   max-width: 100%;
 }
 
+/* Trashegon ngjyren e tekstit per lidhjet. */
 a {
 color: inherit;
 }
 
+/* Vizon nje kontur rreth lidhjes me fokus nga tastiera. */
 a:focus-visible {
 outline: 3px solid var(--coral);
   outline-offset: 4px;
 }
 
+/* Mban lidhjen per kalimin te permbajtja jashte pamjes derisa te marre fokus. */
 .skip-link {
 position: absolute;
   z-index: 10;
@@ -58,10 +66,12 @@ position: absolute;
   font-weight: 700;
 }
 
+/* E sjell lidhjen ne ekran kur perdoruesi e zgjedh me Tab. */
 .skip-link:focus {
 transform: translateY(0);
 }
 
+/* Mban kreun ne krye te ekranit gjate levizjes. */
 .site-header {
 position: sticky;
   top: 0;
@@ -70,19 +80,23 @@ position: sticky;
   border-bottom: 1px solid var(--line);
 }
 
+/* Le vend per kreun kur nje lidhje hap seksionin sipas ID-se. */
 section[id] {
 scroll-margin-top: 104px;
 }
 
+/* Siguron lartesi minimale per zonen e navigimit. */
 .site-header .container {
 min-height: 78px;
 }
 
+/* Qendron permbajtjen dhe kufizon gjeresine ne 1120px. */
 .container {
 width: min(1120px, calc(100% - 48px));
   margin-inline: auto;
 }
 
+/* Vendos logon dhe menune ne skaje te kunderta. */
 .nav-inner {
 display: flex;
   align-items: center;
@@ -90,6 +104,7 @@ display: flex;
   gap: 24px;
 }
 
+/* Mban simbolin dhe emrin e faqes ne nje rresht. */
 .brand {
 display: flex;
   align-items: center;
@@ -102,6 +117,7 @@ display: flex;
   white-space: nowrap;
 }
 
+/* Krijon nje katror dhe vendos simbolin ne qender. */
 .brand-mark {
 display: grid;
   width: 32px;
@@ -114,31 +130,37 @@ display: grid;
   font-weight: 700;
 }
 
+/* Perdor shkronja me te holla per nje pjese te emrit. */
 .brand-light {
 font-weight: 400;
 }
 
+/* Rreshton lidhjet me largesi te barabarte. */
 .nav-links {
 display: flex;
   align-items: center;
   gap: 26px;
 }
 
+/* Cakton madhesine dhe trashesine e tekstit te menuse. */
 .nav-links .nav-link {
 font-size: 13px;
   font-weight: 700;
 }
 
+/* Heq nenvizimin nga lidhjet e menuse dhe te fundit te faqes. */
 .nav-links .nav-link,
 .footer-meta a {
 text-decoration: none;
 }
 
+/* Ndryshon ngjyren e lidhjeve kur kursori kalon mbi to. */
 .nav-links .nav-link:hover,
 .footer-meta a:hover {
 color: #863858;
 }
 
+/* Nenvizon lidhjen qe HTML shenon si faqen aktuale. */
 .nav-links .nav-link[aria-current="page"] {
 color: #934264;
   text-decoration: underline;
@@ -147,6 +169,7 @@ color: #934264;
   text-underline-offset: 6px;
 }
 
+/* Dallon kontaktin me kornize dhe kalim gradual te ngjyrave. */
 .nav-links .nav-contact {
 display: inline-flex;
   align-items: center;
@@ -156,11 +179,13 @@ display: inline-flex;
   transition: background-color 160ms ease, color 160ms ease;
 }
 
+/* Kalon ne tekst te bardhe mbi sfond te erret. */
 .nav-links .nav-contact:hover {
 background: var(--ink);
   color: var(--white);
 }
 
+/* Rreshton etiketen me simbolin dhe i kthen shkronjat ne te medha. */
 .eyebrow {
 display: flex;
   align-items: center;
@@ -173,15 +198,18 @@ display: flex;
   text-transform: uppercase;
 }
 
+/* Merr hapesiren siper dhe poshte seksionit nga variabla e perbashket. */
 .section-pad {
 padding-block: var(--space-section);
 }
 
+/* Vendos tekst te bardhe mbi sfondin e erret te fundit te faqes. */
 .site-footer {
 background: var(--pine);
   color: var(--white);
 }
 
+/* Ndan fundin e faqes ne tri kolona te barabarta. */
 .footer-inner {
 display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -190,10 +218,12 @@ display: grid;
   padding-block: 24px;
 }
 
+/* Pershtat logon me sfondin e erret. */
 .brand-footer {
 color: var(--white);
 }
 
+/* Qendron sloganin dhe e shfaq me shkronja te pjerreta. */
 .footer-tagline {
 margin: 0;
   text-align: center;
@@ -203,6 +233,7 @@ margin: 0;
   font-style: italic;
 }
 
+/* Rreshton informacionin djathtas dhe lejon kalimin ne rresht te ri. */
 .footer-meta {
 display: flex;
   flex-wrap: wrap;
@@ -212,36 +243,45 @@ display: flex;
   font-size: 11px;
 }
 
+/* Thekson lidhjet ne fund te faqes. */
 .footer-meta a {
 color: var(--white);
   font-weight: 700;
 }
 
+/* Mban te fshehura elementet me atributin hidden edhe kur kane stil tjeter display. */
 [hidden] {
 display: none !important;
 }
 
+/* Percakton animacionin e hyrjes qe perdorin disa faqe. */
 @keyframes page-arrive {
+/* Nis me elementin transparent dhe 12px me poshte. */
 from {
 opacity: 0;
     transform: translateY(12px);
 }
 
+/* E kthen elementin ne pozicionin fillestar me dukshmeri te plote. */
 to {
 opacity: 1;
     transform: translateY(0);
 }
 }
 
+/* Zbaton rregullat e meposhtme deri ne gjeresine 991.98px. */
 @media (max-width: 991.98px) {
+/* Ul hapesiren vertikale te seksioneve ne 82px. */
 :root {
 --space-section: 82px;
 }
 
+/* Rezervon me shume vend per menune me disa rreshta. */
 section[id] {
 scroll-margin-top: 130px;
 }
 
+/* Qendron logon dhe menune kur kalojne ne rreshta te ndare. */
 .nav-inner {
 flex-wrap: wrap;
     justify-content: center;
@@ -249,6 +289,7 @@ flex-wrap: wrap;
     padding-block: 12px;
 }
 
+/* Lejon lidhjet te ndahen ne disa rreshta. */
 .nav-links {
 flex-wrap: wrap;
     justify-content: center;
@@ -256,27 +297,34 @@ flex-wrap: wrap;
 }
 }
 
+/* Pershtat faqen per ekrane deri ne 767.98px. */
 @media (max-width: 767.98px) {
+/* Vendos tri pjeset e fundit te faqes ne nje kolone. */
 .footer-inner {
 grid-template-columns: 1fr;
     justify-items: center;
     text-align: center;
 }
 
+/* Qendron lidhjet poshte sloganit. */
 .footer-meta {
 justify-content: center;
 }
 }
 
+/* Pershtat faqen per ekrane deri ne 620px. */
 @media (max-width: 620px) {
+/* Ul hapesiren e seksioneve ne 68px. */
 :root {
 --space-section: 68px;
 }
 
+/* Le nga 18px ne secilen ane ne ekrane te ngushta. */
 .container {
 width: min(100% - 36px, 1120px);
 }
 
+/* Rregullon largesine mes logos dhe menuse. */
 .nav-inner {
 flex-wrap: wrap;
     justify-content: center;
@@ -284,6 +332,7 @@ flex-wrap: wrap;
     padding-block: 14px;
 }
 
+/* I jep menuse nje rresht te plote per lidhjet. */
 .nav-links {
 width: 100%;
     justify-content: center;
@@ -292,11 +341,14 @@ width: 100%;
 }
 }
 
+/* Respekton kerkesen e perdoruesit per me pak levizje. */
 @media (prefers-reduced-motion: reduce) {
+/* Rikthen levizjen standarde te shfletuesit. */
 html {
 scroll-behavior: auto;
 }
 
+/* Shkurton animacionet dhe kalimet edhe per pseudo-elementet. */
 *,
 *::before,
 *::after {

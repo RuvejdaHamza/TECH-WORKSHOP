@@ -1,26 +1,32 @@
+/* Perdor clamp per te mbajtur hapesiren vertikale mes 72px dhe 128px. */
 .page-intro {
 padding-block: clamp(72px, 10vw, 128px);
   background: linear-gradient(115deg, var(--pine), #63354f);
   color: var(--white);
 }
 
+/* Kalon ne sfond roze me tekst te erret. */
 .page-intro-alt {
 background: linear-gradient(115deg, #f5a9c7, #faeaf0);
   color: var(--ink);
 }
 
+/* Shfaq hyrjen gradualisht me animacionin nga shared.css. */
 .page-intro .container {
 animation: page-arrive 650ms ease-out both;
 }
 
+/* Ndricon etiketen mbi sfondin e erret. */
 .page-intro .eyebrow {
 color: #e8c7d5;
 }
 
+/* Erreson etiketen mbi sfondin roze. */
 .page-intro-alt .eyebrow {
 color: #684b59;
 }
 
+/* Kufizon gjeresine e titullit dhe afron rreshtat e tij. */
 .page-intro h1 {
 max-width: 900px;
   margin: 20px 0;
@@ -30,25 +36,30 @@ max-width: 900px;
   line-height: 1.05;
 }
  
+/* Thekson me ngjyre fjalet brenda elementit em. */
 .page-intro h1 em {
 color: var(--lime);
   font-weight: 400;
 }
 
+/* Pershtat ngjyren e theksimit me sfondin e hapur. */
 .page-intro-alt h1 em {
 color: #843957;
 }
 
+/* Kufizon gjatesine e rreshtave ne paragrafin e fundit te hyrjes. */
 .page-intro > .container > p:last-child {
 max-width: 640px;
   margin: 0;
   color: #e7c8d4;
 }
 
+/* Rrit kontrastin e paragrafit mbi sfondin roze. */
 .page-intro-alt > .container > p:last-child {
 color: #553344;
 }
 
+/* Rezervon te pakten 220px per kategorine dhe ia le pjesen tjeter kerkimit. */
 .agenda-tools {
 display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(220px, 0.5fr);
@@ -57,6 +68,7 @@ display: grid;
   max-width: 820px;
 }
 
+/* Vendos etiketen mbi fushen me 7px hapesire mes tyre. */
 .search-field {
 display: grid;
   gap: 7px;
@@ -65,6 +77,7 @@ display: grid;
   font-weight: 700;
 }
 
+/* U jep kerkimit dhe listes se kategorive te njejten pamje. */
 .search-field input,
 .search-field select {
 width: 100%;
@@ -77,24 +90,28 @@ width: 100%;
   font: inherit;
 }
 
+/* Tregon me kontur se cili filter ka fokusin e tastieres. */
 .search-field input:focus-visible,
 .search-field select:focus-visible {
 outline: 3px solid var(--coral);
   outline-offset: 2px;
 }
 
+/* Ndan numrin e aktiviteteve nga filtrat dhe tabela. */
 .filter-status {
 margin: 26px 0 12px;
   color: var(--ink-soft);
   font-size: 13px;
 }
 
+/* Lejon levizjen horizontale vetem brenda zones se tabeles. */
 .table-wrap {
 overflow-x: auto;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
 
+/* Ruan te pakten 680px gjeresi dhe bashkon kufijte e qelizave. */
 .agenda-table {
 width: 100%;
   min-width: 680px;
@@ -102,6 +119,7 @@ width: 100%;
   text-align: left;
 }
 
+/* Vendos pershkrimin e tabeles ne te majte. */
 .agenda-table caption {
 padding: 12px 0;
   color: var(--ink-soft);
@@ -109,6 +127,7 @@ padding: 12px 0;
   text-align: left;
 }
 
+/* Rreshton permbajtjen lart dhe ndan rreshtat me vija. */
 .agenda-table th,
 .agenda-table td {
 padding: 16px 14px;
@@ -116,23 +135,27 @@ padding: 16px 14px;
   vertical-align: top;
 }
 
+/* Dallon titujt e kolonave me sfond roze. */
 .agenda-table thead th {
 background: #faeaf0;
   color: var(--ink);
   font-size: 12px;
 }
 
+/* Perdor fontin e titujve per kokat e rreshtave. */
 .agenda-table tbody th {
 font-family: var(--font-display);
   font-size: 18px;
   font-weight: 400;
 }
 
+/* Shfaq detajet e aktiviteteve me tekst me te vogel. */
 .agenda-table tbody td {
 color: var(--ink-soft);
   font-size: 13px;
 }
 
+/* Dallon mesazhin pa rezultate me sfond roze dhe vije anesore. */
 .empty-state {
 margin: 24px 0;
   padding: 18px;
@@ -141,17 +164,22 @@ margin: 24px 0;
   color: var(--ink);
 }
 
+/* Pershtat faqen per ekrane deri ne 767.98px. */
 @media (max-width: 767.98px) {
+/* Zvogelon titullin e hyrjes ne 48px. */
 .page-intro h1 {
 font-size: 48px;
 }
 }
 
+/* Pershtat faqen per ekrane deri ne 620px. */
 @media (max-width: 620px) {
+/* Vendos kerkimin dhe kategorine njeri nen tjetrin. */
 .agenda-tools {
 grid-template-columns: 1fr;
 }
 
+/* Ul madhesine e titullit te hyrjes ne 42px. */
 .page-intro h1 {
 font-size: 42px;
 }

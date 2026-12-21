@@ -1,3 +1,4 @@
+// Shfaq vitin aktual dhe daten e sotme me emrin e muajit ne shqip.
 function updateDateLabels() {
   const today = new Date();
   const isoDate = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
