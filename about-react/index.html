@@ -20,6 +20,9 @@
     footer, .btn-dark { background: #321b28; color: white; }
     .btn-dark { border-radius: 0; padding: 12px 20px; }
     .btn-dark:hover { background: #51263b; }
+    a { color: inherit; text-decoration: none; }
+    a:hover, [aria-current] { text-decoration: underline; text-underline-offset: 5px; }
+    a:focus-visible { outline: 3px solid #e86196; outline-offset: 4px; }
   </style>
 </head>
 <body>
@@ -54,6 +57,7 @@
 
       return (
         <>
+          <a className="visually-hidden-focusable" href="#main">Kalo te përmbajtja</a>
           <header>
             <Container className="d-flex flex-wrap align-items-center gap-3 py-3">
               <a className="me-auto fw-bold" href="../index.html">▣ techworkshop</a>
@@ -66,7 +70,7 @@
               </nav>
             </Container>
           </header>
-          <main>
+          <main id="main" tabIndex={-1}>
             <section className="intro">
               <Container className="py-5">
                 <small className="text-uppercase fw-bold">Mëso duke krijuar</small>
