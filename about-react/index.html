@@ -22,6 +22,17 @@
   <script type="text/babel">
     const { Container, Row, Col, Button } = ReactBootstrap;
 
+    // Merr numrin, titullin dhe tekstin si props per secilen vlere.
+    function Vlera({ numer, titull, tekst }) {
+      return (
+        <Col as="article" md={4} className="py-3">
+          <small>{numer}</small>
+          <h3 className="h4">{titull}</h3>
+          <p>{tekst}</p>
+        </Col>
+      );
+    }
+
     // Nderton faqen Rreth me seksionet e workshop-it.
     function About() {
       const [open, setOpen] = React.useState(false);
@@ -74,6 +85,9 @@
                     </ul>
                   </aside>
                 </Col>
+              </Row>
+              <Row className="border-top border-bottom">
+                <Vlera numer="01" titull="Eksploro" tekst="Bëj pyetje dhe provo ide pa frikë nga gabimet." />
               </Row>
             </Container>
           </main>
