@@ -51,16 +51,19 @@ function initRegistrationForm() {
     const age = Number(values.age);
     const invalidFields = [];
 
-    if (name.length < 2) {
-      setFieldError(fields.fullName, "Shkruaj emrin dhe mbiemrin.");
+    const nameParts = name.normalize().split(/\s+/);
+    const validNamePart = /^\p{L}+(?:['’-]\p{L}+)*$/u;
+    if (nameParts.length < 2 || !nameParts.every(part => validNamePart.test(part))) {
+      setFieldError(fields.fullName, "Shkruaj emrin dhe mbiemrin me shkronja, p.sh. Ana Krasniqi.");
       invalidFields.push(fields.fullName.input);
     }
-    if (!fields.email.input.validity.valid || !email) {
-      setFieldError(fields.email, "Shkruaj një adresë email të vlefshme.");
+    if (!fields.email.input.validity.valid || !/@[^@]+\.[a-z]{2,}$/i.test(email)) {
+      setFieldError(fields.email, "Shkruaj një email të vlefshëm, p.sh. ana@example.com.");
       invalidFields.push(fields.email.input);
     }
-    if (!/^[0-9+() -]{7,}$/.test(phone) || phoneDigits.length < 7) {
-      setFieldError(fields.phone, "Shkruaj një numër telefoni të vlefshëm.");
+    const phoneFormat = /^(?:\+[1-9]\d{0,2}[ -]?)?(?:\(\d{2,4}\)[ -]?)?\d+(?:[ -]\d+)*$/;
+    if (!phoneFormat.test(phone) || phoneDigits.length < 7 || phoneDigits.length > 15) {
+      setFieldError(fields.phone, "Shkruaj një numër telefoni, p.sh. 044123456 ose +38344123456.");
       invalidFields.push(fields.phone.input);
     }
     if (!Number.isInteger(age) || age < 15 || age > 99) {

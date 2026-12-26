@@ -1,87 +1,117 @@
 # Tech Workshop
 
-**Universiteti i Prishtines · Fakulteti i Inxhinierise Elektrike dhe Kompjuterike**
-Inxhinieri Kompjuterike dhe Softuerike · Programimi ne Ueb nga Ana e Klientit · 2026
+**Universiteti i Prishtinës · Fakulteti i Inxhinierisë Elektrike dhe Kompjuterike**
+Inxhinieri Kompjuterike dhe Softuerike · Programimi në Ueb nga Ana e Klientit · 2026
 
-Tech Workshop u drejtohet te rinjve nga mosha 15 vjec qe duan te provojne teknologjine permes ushtrimeve praktike. Vizitoret mund te eksplorojne agjenden, te gjejne ide projektesh sipas interesave dhe te kontrollojne te dhenat e aplikimit.
+Tech Workshop është një faqe për të rinjtë nga mosha 15 vjeç që duan të mësojnë përmes ushtrimeve praktike. Vizitori mund të kërkojë një aktivitet në agjendë, të zgjedhë një ide projekti sipas aftësive që dëshiron të zhvillojë dhe të kontrollojë të dhënat e aplikimit.
 
-Projekti ka dy pjese. Faqja kryesore dhe kater faqet e tjera perdorin HTML, CSS dhe JavaScript. Dosja [about-react](about-react/index.html) permban versionin e vecante te faqes Rreth me React dhe React Bootstrap.
+Projekti ka dy pjesë. Faqja kryesore dhe katër faqet e tjera janë ndërtuar me HTML, CSS dhe JavaScript. Projekti i veçantë në [about-react](about-react/index.html) rikrijon faqen **Rreth** me React dhe React Bootstrap.
 
 ## Si hapet projekti
 
-1. Shkarko ose klono [repository-n e projektit](https://github.com/RuvejdaHamza/TECH-WORKSHOP).
-2. Hap `index.html` ne shfletues per faqen klasike ose `about-react/index.html` per demonstrimin me React.
-3. Per te perdorur XAMPP, vendos dosjen `TECH-WORKSHOP` brenda `htdocs`, nis Apache dhe hap [faqen klasike](http://localhost/TECH-WORKSHOP/) ose [faqen React](http://localhost/TECH-WORKSHOP/about-react/).
+1. Shkarko ose klono [projektin nga GitHub](https://github.com/RuvejdaHamza/TECH-WORKSHOP).
+2. Hap [index.html](index.html) në shfletues. Për versionin React hap [about-react/index.html](about-react/index.html).
+3. Nëse përdor XAMPP, vendose dosjen `TECH-WORKSHOP` në `htdocs` dhe nis Apache. Hape [faqen kryesore](http://localhost/TECH-WORKSHOP/) ose [versionin React](http://localhost/TECH-WORKSHOP/about-react/).
 
-Nuk nevojiten npm, PHP ose baze e te dhenave. Per imazhin e jashtem, jQuery dhe librarite e React duhet lidhje interneti. Filtrat e projekteve funksionojne edhe me JavaScript te zakonshem kur jQuery nuk ngarkohet.
+Nuk kërkohet instalimi i paketave me npm, PHP apo bazë e të dhënave. Për demonstrimin me React nevojitet internet sepse libraritë ngarkohen nga jsDelivr. Edhe imazhi i jashtëm dhe jQuery ngarkohen nga interneti.
 
 ## Faqet dhe funksionet
 
-| Faqja | Cfare mund te beje vizitori |
+| Faqja | Çfarë mund të bëjë vizitori |
 | --- | --- |
-| [Kreu](index.html) | Lexon per workshop-in, aktivitetet dhe perfitimet, pastaj kalon te regjistrimi. |
-| [Rreth](about.html) | Njeh menyren e punes, grupmoshen dhe tri vlerat e workshop-it. |
-| [Agjenda](agenda.html) | Kerkon ne tabelen e aktiviteteve dhe filtron sipas temes. |
-| [Projektet](projects.html) | Eksploron gjashte ide dhe kerkon sipas titullit, pershkrimit, kategorise ose aftesive. |
-| [Regjistrimi](register.html) | Kontrollon emrin, emailin, telefonin dhe moshen. |
+| [Kreu](index.html) | Njihet me aktivitetet dhe përfitimet e workshop-it dhe kalon te formulari. |
+| [Rreth](about.html) | Lexon për grupmoshën, mënyrën e punës dhe tri vlerat e workshop-it. |
+| [Agjenda](agenda.html) | Kërkon në tabelën e aktiviteteve, filtron sipas kategorisë dhe sheh kohëzgjatjen. |
+| [Projektet](projects.html) | Eksploron gjashtë ide dhe kërkon sipas titullit, përshkrimit, kategorisë ose aftësive. |
+| [Regjistrimi](register.html) | Plotëson katër fusha dhe zgjedh **Kontrollo aplikimin** për të parë gabimet ose konfirmimin. |
 
-**Formulari eshte demonstrues.** Kontrolli behet ne shfletues. Te dhenat nuk ruhen dhe nuk dergohen ne server. Mesazhi i suksesit konfirmon vetem qe fushat kaluan kontrollin.
+### Si funksionon formulari
 
-## Organizimi i kodit
+**Formulari është demonstrues.** Të dhënat kontrollohen në shfletues. Ato nuk ruhen dhe nuk dërgohen në server. Mesazhi i suksesit konfirmon vetëm se të dhënat i kanë kaluar kontrollet.
 
-### HTML dhe CSS
+| Fusha | Rregulli | Shembull i vlefshëm |
+| --- | --- | --- |
+| Emri dhe mbiemri | Së paku dy pjesë me shkronja. Lejohen shkronjat shqipe, viza dhe apostrofi brenda emrit. | Ana Krasniqi |
+| Email-i | Adresë e vlefshme sipas fushës HTML të email-it, me prapashtesë prej së paku dy shkronjash. | ana@example.com |
+| Telefoni | Nga 7 deri në 15 shifra. Lejohet prefiksi ndërkombëtar me `+` në fillim, kodi në kllapa dhe ndarja e grupeve me hapësira ose viza. | `044123456` ose `+383 44 123 456` |
+| Mosha | Numër i plotë nga 15 deri në 99, përfshirë kufijtë. | 18 |
 
-- Faqet perdorin elemente semantike si `header`, `nav`, `main`, `section`, `article` dhe `footer`. Secila faqe ka titull dhe pershkrim per motoret e kerkimit.
-- Etiketat e fushave, teksti alternativ i imazhit, lidhja per kalim te permbajtja dhe fokusi i dukshem ndihmojne navigimin me tastiere dhe lexues ekrani.
-- [css/shared.css](css/shared.css) percakton ngjyrat, fontet, navigimin, fundin e faqes dhe animacionin `page-arrive`. Secila faqe ka edhe fajllin e vet ne [css](css/).
-- Flexbox dhe Grid organizojne permbajtjen. Media queries pershtatin kolonat dhe hapesirat per telefon, tablet dhe kompjuter. Efektet perdorin `:hover`, `:focus-visible`, `:nth-child`, transitions, transforms dhe keyframes. Faqja respekton `prefers-reduced-motion`.
+Kur ka gabime, secila fushë e pavlefshme merr një mesazh shpjegues dhe fokusi kalon te gabimi i parë. Pas kontrollit të suksesshëm formulari pastrohet dhe konfirmimi fshihet pas 10 sekondash.
 
-### JavaScript
+## Zbatimi teknik
 
-| Fajlli | Zbatimi |
+### HTML, SEO dhe qasshmëria
+
+Pesë faqet përdorin elemente semantike si `header`, `nav`, `main`, `section`, `article` dhe `footer`. Secila ka titull, përshkrim për motorët e kërkimit dhe një titull kryesor `h1`. Agjenda paraqitet si tabelë, ndërsa aftësitë e projekteve si lista.
+
+Imazhi ka tekst alternativ. Etiketat e fushave, lidhja për kalim te përmbajtja dhe fokusi i dukshëm ndihmojnë navigimin me tastierë. Formulari përdor `aria-describedby` dhe `aria-invalid` për të lidhur fushat me gabimet përkatëse.
+
+### CSS dhe përshtatja me ekranin
+
+[shared.css](css/shared.css) përcakton ngjyrat, tipografinë, navigimin, fundin e faqes dhe animacionin `page-arrive`. Secila faqe ka edhe skedarin e vet në [dosjen css](css/).
+
+- Flexbox dhe CSS Grid organizojnë përmbajtjen. Rregullat `@media` përshtatin kolonat dhe hapësirat për telefon, tablet dhe kompjuter.
+- Gradientët, kufijtë, `margin` dhe `padding` dallojnë seksionet dhe kartat.
+- Pseudo-klasat `:hover`, `:focus-visible` dhe `:nth-child` kontrollojnë pamjen e elementeve. Efektet përdorin `transition`, `transform` dhe `@keyframes`. Faqja respekton preferencën `prefers-reduced-motion`.
+
+### JavaScript dhe jQuery
+
+| Skedari | Përgjegjësia |
 | --- | --- |
-| [shared.js](js/shared.js) | `updateDateLabels` perdor `Date` dhe perpunimin e tekstit per daten ne shqip dhe vitin aktual. |
-| [agenda.js](js/agenda.js) | `filterRows` kombinon kerkimin dhe kategorine, fsheh rreshtat qe nuk perputhen dhe perditeson numrin e aktiviteteve. |
-| [projects.js](js/projects.js) | `filter` zgjedh objektet nga lista, `map` krijon kartat dhe `reduce` mbledh aftesite e shfaqura. jQuery 3.7.1 lidh ngjarjet `input` dhe `change` me funksionin `renderProjectIdeas`. |
-| [register.js](js/register.js) | `FormData` lexon fushat. Funksionet callback trajtojne ndryshimet dhe dergimin e formularit. Gabimet shfaqen prane fushave, fokusi kalon te gabimi i pare dhe `setTimeout` fsheh suksesin pas 10 sekondash. |
+| [shared.js](js/shared.js) | `updateDateLabels` përdor `Date` dhe përpunimin e tekstit për të shfaqur datën në shqip dhe vitin aktual. |
+| [agenda.js](js/agenda.js) | `filterRows` kombinon tekstin e kërkimit me kategorinë, fsheh rreshtat që nuk përputhen dhe përditëson numrin e aktiviteteve në DOM. |
+| [projects.js](js/projects.js) | `filter` zgjedh objektet nga vargu i projekteve, `map` krijon kartat dhe listat, ndërsa `reduce` llogarit numrin e aftësive të shfaqura. jQuery 3.7.1 lidh ngjarjet `input` dhe `change` me `renderProjectIdeas`. |
+| [register.js](js/register.js) | `FormData` lexon të dhënat. Funksionet callback trajtojnë ndryshimin dhe dorëzimin e formularit. Shprehjet e rregullta kontrollojnë formatin e vlerave dhe `setTimeout` fsheh konfirmimin. |
 
-## Projekti i vecante me React
+### Projekti i veçantë me React dhe React Bootstrap
 
-[Rreth me React](about-react/index.html) rikrijon [faqen origjinale](about.html) ne nje fajll. React 18.3.1, React DOM, React Bootstrap 2.10.4, Bootstrap 5.3.3 dhe Babel Standalone ngarkohen nga jsDelivr. Babel mundeson perdorimin e JSX direkt ne shfletues.
+Për krahasim, hap [faqen klasike Rreth](about.html) dhe [versionin React](about-react/index.html). Në versionin klasik të dy paragrafët janë pjesë e HTML-së statike. Në React, butoni **Lexo më shumë** shfaq paragrafin e dytë dhe **Lexo më pak** e fsheh përsëri.
 
-- **About** organizon faqen. `useState(false)` mban paragrafin shtese te mbyllur ne fillim. Butoni therret `toggleDetails` per ta hapur ose mbyllur dhe perditeson `aria-expanded`.
-- **Vlera** merr `numer`, `titull` dhe `tekst` si props. I njejti komponent perdoret per Eksploro, Bashkepuno dhe Ndaj.
-- **React Bootstrap** perdor `Container`, `Row` dhe `Col` per organizimin e faqes dhe `Button` per nderveprim. Klasat e Bootstrap percaktojne edhe madhesite e titujve dhe hapesirat.
+- Komponenti `About` ruan gjendjen e paragrafit me `useState(false)`. Funksioni `toggleDetails` ndryshon gjendjen dhe React përditëson tekstin e butonit, dukshmërinë e paragrafit dhe atributin `aria-expanded`.
+- Komponenti `Vlera` merr `numer`, `titull` dhe `tekst` si props. Ai ripërdoret për **Eksploro**, **Bashkëpuno** dhe **Ndaj**.
+- React Bootstrap ofron `Container`, `Row` dhe `Col` për organizimin e përmbajtjes dhe `Button` për ndërveprim. Klasat e Bootstrap përcaktojnë tipografinë dhe hapësirat.
 
-Ne versionin klasik, te dy paragrafet jane pjese e HTML-se statike. Ne React, ndryshimi i gjendjes percakton dukshmerine e paragrafit te dyte.
+Versioni përdor React dhe React DOM 18.3.1, React Bootstrap 2.10.4 dhe Bootstrap 5.3.3. Babel Standalone përpunon JSX drejtpërdrejt në shfletues.
+
+## Vështirësitë dhe zgjidhjet
+
+| Vështirësia | Zgjidhja |
+| --- | --- |
+| Tabela e agjendës kërkon më shumë hapësirë në telefon. | Tabela mund të lëvizë horizontalisht brenda zonës së vet pa zgjeruar faqen. |
+| Kërkimi dhe kategoria mund të japin një listë bosh. | Të dy kushtet kontrollohen së bashku dhe shfaqet një mesazh kur nuk ka rezultate. |
+| jQuery mund të mos ngarkohet nga rrjeti. | Filtrat e projekteve përdorin `addEventListener` kur jQuery mungon. |
+| Kontrolli vetëm i gjatësisë së emrit pranonte edhe numra. | Emri ndahet në pjesë dhe secila kontrollohet për shkronja Unicode, duke përfshirë ë dhe ç. |
 
 ## Testimi
 
-Faqet klasike u testuan ne **Google Chrome dhe Microsoft Edge** me gjeresi 320, 375, 768 dhe 1366 px. Asnjera nga pese faqet nuk krijoi levizje horizontale ne nivel faqeje. Tabela e agjendes mund te levize brenda zones se vet.
+Pesë faqet klasike dhe versioni React u hapën në **Google Chrome** dhe **Microsoft Edge** në gjerësi 320, 768 dhe 1366 px. Në këto madhësi nuk u vërejt lëvizje horizontale në nivel faqeje. Për pesë faqet klasike u kontrollua edhe gjerësia 375 px.
 
-| Prova | Rezultati i kontrolluar |
+Pas përditësimit të formularit, 12 raste testimi të logjikës së validimit kaluan në Node.js me fusha të simuluara. Këto prova përfshinë emra me shkronja shqipe, formate telefoni, email pa prapashtesë dhe kufij të moshës.
+
+### Si përsëriten kontrollet në shfletues
+
+| Veprimi | Rezultati i pritur |
 | --- | --- |
-| Kerko `zzzzzz` ne agjende dhe projekte | Shfaqet mesazhi pa rezultate. |
-| Pastro kerkimin dhe zgjidh kategorine e pare pas opsionit per te gjitha | Shfaqen 2 aktivitete ne agjende dhe 2 nga 6 ide ne projekte. |
-| Dergo formularin bosh | Shenohen 4 fusha te pavlefshme. |
-| Ploteso fushat me te dhena te vlefshme | Shfaqet konfirmimi i kontrollit lokal. |
-| React, aktivizo dy here butonin e leximit | Logjika kalon nga mbyllur ne hapur dhe perseri ne mbyllur. |
+| Kërko `zzzzzz` në agjendë dhe te projektet. | Shfaqet mesazhi që nuk ka rezultate. |
+| Pastro kërkimin dhe zgjidh kategorinë e parë pas opsionit për të gjitha. | Shfaqen 2 aktivitete në agjendë dhe 2 nga 6 ide te projektet. |
+| Kontrollo formularin bosh. | Shënohen katër fusha të pavlefshme dhe fokusi kalon tek emri. |
+| Provo `Ana`, `ana@gmail`, `++++1234567` dhe moshën `14`. | Secila fushë shfaq gabimin përkatës. |
+| Përdor shembujt e vlefshëm nga tabela e formularit. | Shfaqet konfirmimi lokal dhe fushat pastrohen. |
+| Në versionin React aktivizo dy herë butonin e leximit. | Paragrafi shtesë shfaqet dhe pastaj fshihet. |
 
-Per React u kontrolluan JSX, tri vlerat, lidhjet lokale dhe logjika e butonit. Pamja e ketij versioni ne shfletues mbetet per verifikim.
+## Ekipi dhe menaxhimi në GitHub
 
-## Ekipi dhe GitHub
-
-Kontributet kryesore sipas historikut te Git-it jane grupuar me poshte.
-
-| Anetarja | Pjeset e projektit |
+| Anëtarja | Kontributi kryesor sipas historikut të Git-it |
 | --- | --- |
-| Njomza Thaqi | Faqja kryesore, stilet dhe funksionet e perbashketa |
-| Denisa Isufi | Faqja Rreth dhe stilizimi |
+| Njomza Thaqi | Faqja kryesore, stilet dhe funksionet e përbashkëta |
+| Denisa Isufi | Faqja Rreth dhe stilizimi i saj |
 | Doresa Tolaj | Agjenda, tabela dhe filtrimi |
 | Ruvejda Hamza | Projektet, regjistrimi, versioni React dhe integrimi i faqeve |
 
-- [Repository](https://github.com/RuvejdaHamza/TECH-WORKSHOP) · [Detyrat](https://github.com/RuvejdaHamza/TECH-WORKSHOP/issues) · [GitHub Projects](https://github.com/RuvejdaHamza/TECH-WORKSHOP/projects) · [Historiku i pull requests](https://github.com/RuvejdaHamza/TECH-WORKSHOP/pulls?q=is%3Apr+is%3Aclosed)
-- Fazat e kerkuara ne Kanban jane **To Do → In Progress → Review → Done**.
-- Sipas kerkesave te lendes, drejtuesi i ekipit cakton detyrat dhe shqyrton e miraton pull requests para bashkimit ne `main`. Mentoret duhet te kene qasje per lexim.
+[Depoja e kodit](https://github.com/RuvejdaHamza/TECH-WORKSHOP) · [Detyrat](https://github.com/RuvejdaHamza/TECH-WORKSHOP/issues) · [GitHub Projects](https://github.com/RuvejdaHamza/TECH-WORKSHOP/projects) · [Historiku i pull requests](https://github.com/RuvejdaHamza/TECH-WORKSHOP/pulls?q=is%3Apr+is%3Aclosed)
+
+Sipas kërkesave të lëndës, drejtuesja e ekipit cakton detyrat dhe shqyrton çdo pull request. Bashkimi në `main` kërkon miratimin e saj. Detyrat në tabelën Kanban kalojnë nëpër fazat **To Do → In Progress → Review → Done**. Mentorët duhet të kenë qasje për lexim në depo.
+
+
 
 
